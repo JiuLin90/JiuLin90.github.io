@@ -1,0 +1,46 @@
+---
+layout: default
+title: Interactive Math
+---
+
+<h1>Interactive Math</h1>
+
+<style>
+  #menu a[href="interactive.html"] { background: #1a3a5a; color: white; }
+  .math-activity { display: grid; grid-template-columns: 1.1fr 1fr; gap: 2rem; margin: 2rem 0 3.25rem; align-items: start; }
+  .math-activity h2 { font: bold 1.8rem/1.2 Georgia, "Times New Roman", serif; letter-spacing: 0; margin: 0 0 .7rem; }
+  .math-activity a { color: #1a3a5a; text-underline-offset: .19em; }
+  .math-activity h2 a { text-decoration: none; }
+  .math-activity h2 a:hover { text-decoration: underline; }
+  .math-activity p { line-height: 1.6; letter-spacing: .01em; margin: .75rem 0; }
+  .math-activity .course { color: #526477; font-size: .875rem; margin: 0 0 .5rem; }
+  .math-activity figure { margin: 0; }
+  .math-activity img { display: block; width: 100%; height: auto; border-radius: 4px; }
+  .math-activity figcaption { margin-top: .55rem; color: #526477; font-size: .875rem; line-height: 1.5; letter-spacing: .01em; }
+  .math-activity .play { display: inline-block; background: #1a3a5a; color: white; border-radius: 5px; font-weight: 600; padding: .72rem 1.05rem; margin-top: .5rem; text-decoration: none; }
+  .math-activity .play:hover { background: #245685; }
+  .math-activity .links { display: flex; gap: .5rem 1.1rem; align-items: baseline; flex-wrap: wrap; }
+  .math-activity .notes { font-size: .94rem; }
+  @media (max-width: 925px) { .math-activity { grid-template-columns: 1fr; gap: 1.5rem; } }
+</style>
+
+<article class="math-activity">
+  <div>
+    <p class="course">MATH 101A &nbsp;·&nbsp; Differentiation</p>
+    <h2><a href="Interactive/differentiation-game.html">Differentiation Game</a></h2>
+    <p>Suppose you draw sin&nbsp;<i>u</i>, <i>u</i>²&nbsp;+&nbsp;3, and the chain rule.
+      Which function will you differentiate? What changes if you swap the two cards?</p>
+    <p>In my calculus lab, students take turns designing a problem, solving it,
+      and checking a classmate’s work. They draw from 42 function cards and
+      practice the product, quotient, and chain rules.</p>
+    <div class="links">
+      <a class="play" href="Interactive/differentiation-game.html">Play now &nbsp;→</a>
+      <a class="notes" href="Interactive/differentiation-game.html#classroom">Classroom materials</a>
+    </div>
+  </div>
+  <figure>
+    <img src="Interactive/differentiation-game.jpg" width="1182" height="665"
+         alt="Five cloth bags with differentiation rules and instructions clipped to the front.">
+    <figcaption>The paper version of the game. Each bag holds the function cards.</figcaption>
+  </figure>
+</article>
