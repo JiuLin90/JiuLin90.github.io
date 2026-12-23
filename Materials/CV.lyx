@@ -11469,8 +11469,7 @@ SUMMARY
 \series bold
 29
 \series default
- regular course sections (incl.
- 2 scheduled),
+ regular course sections,
  
 \series bold
 1
@@ -11683,7 +11682,7 @@ Introductory Calculus II:
 \begin_inset Text
 
 \begin_layout Plain Layout
-2027 Spring (scheduled)
+2027 Spring
 \end_layout
 
 \end_inset
@@ -12034,7 +12033,7 @@ Complex Analysis
 \begin_inset Text
 
 \begin_layout Plain Layout
-2027 Spring (scheduled),
+2027 Spring,
  2024 Fall
 \end_layout
 
