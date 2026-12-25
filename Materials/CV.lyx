@@ -469,7 +469,7 @@ status collapsed
 \align right
 \begin_inset Graphics
 	filename date.png
-	scale 5
+	width 1in
 
 \end_inset
 
@@ -2206,14 +2206,7 @@ Publications
 \begin_inset space \hspace*{\fill}
 \end_inset
 
-(Underlining identifies coauthors who were undergraduates when the research was
-\end_layout
-
-\begin_layout Section*
-\noindent
-
-\size footnotesize
-conducted)
+(Underlining identifies coauthors who were undergraduates when the research was conducted)
 \end_layout
 
 \begin_layout Subsection*
@@ -6684,6 +6677,10 @@ Journal of Ningde Normal University (Natural Science)
 </row>
 </lyxtabular>
 
+\end_inset
+
+
+\begin_inset VSpace -14pt
 \end_inset
 
 
@@ -12286,7 +12283,7 @@ Consolidated Calculus
 \end_inset
 
 
-\begin_inset VSpace -20bp
+\begin_inset VSpace -9bp
 \end_inset
 
 
@@ -12741,7 +12738,7 @@ Riemann Zeta-Function,
 \series bold
 \shape smallcaps
 \size large
-Services
+Service
 \end_layout
 
 \begin_layout Subsection*
@@ -12750,18 +12747,131 @@ Services
 \series bold
 \shape smallcaps
 \size large
-Academic Services and Memberships
+Professional Service
 \end_layout
 
 \begin_layout Standard
 \noindent
 \begin_inset Tabular
-<lyxtabular version="3" rows="5" columns="3">
+<lyxtabular version="3" rows="4" columns="3">
 <features tabularvalignment="middle">
 <column alignment="left" valignment="top" width="0pt">
 <column alignment="left" valignment="top" width="0pt">
 <column alignment="left" valignment="top" width="0pt" varwidth="true">
-<row>
+<row interlinespace="2pt">
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2025–Present
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset space ~
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Reviewer
+\series default
+,
+ 
+\shape italic
+Mathematical Reviews
+\shape default
+ (American Mathematical Society).
+ Wrote four reviews in 2026.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row interlinespace="2pt">
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2014–Present
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Journal referee.
+
+\series default
+ In 2026,
+ reviewed two manuscripts,
+ one for 
+\shape italic
+The Ramanujan Journal
+\shape default
+ and one for 
+\shape italic
+Contributions to Discrete Mathematics
+\shape default
+.
+ Other journals include 
+\shape italic
+Journal of Number Theory
+\shape default
+,
+ 
+\shape italic
+Journal of Difference Equations and Applications
+\shape default
+,
+ and 
+\shape italic
+Journal of Symbolic Computation
+\shape default
+.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row interlinespace="2pt">
 <cell alignment="left" valignment="top" usebox="none">
 \begin_inset Text
 
@@ -12771,7 +12881,7 @@ Academic Services and Memberships
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" usebox="none">
+<cell alignment="left" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -12780,39 +12890,36 @@ Academic Services and Memberships
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" usebox="none">
+<cell alignment="left" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Judge for the Jiangsu Regional Division of the China Undergraduate Mathematical Contest in Modeling (CUMCM),
- Sept.
- 26–27,
+\series bold
+Judge
+\series default
+,
+ Jiangsu regional round of the China Undergraduate Mathematical Contest in Modeling (CUMCM),
  Nanjing Forestry University,
  Nanjing,
- Jiangsu,
- P.R.
- China.
+ China,
+ September 26–27.
 \end_layout
 
 \end_inset
 </cell>
 </row>
 <row>
-<cell alignment="center" valignment="top" color="default" usebox="none">
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2025–2026
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -12821,238 +12928,37 @@ Judge for the Jiangsu Regional Division of the China Undergraduate Mathematical 
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" color="default" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-\begin_inset space ~
-\end_inset
-
-
-\begin_inset space ~
-\end_inset
-
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" color="default" usebox="none">
+<cell alignment="left" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Organizer of the mini-symposium 
-\family default
+\series bold
+Minisymposium organizer
 \series default
-\shape slanted
-\size default
-\emph default
-\nospellcheck default
-\bar default
-\strikeout default
-\xout default
-\uuline default
-\uwave default
-\noun default
-\color inherit
+,
+ 
+\shape italic
 Special Functions with Applications in Number Theory and Combinatorics
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
- at The SIAM Annual Meeting,
- July 6–10,
+\shape default
+.
+\begin_inset Newline newline
+\end_inset
+
+SIAM Annual Meeting,
  Cleveland,
  OH,
- U.S.A.
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-2025–Present
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Reviewer for Mathematical Reviews @ AMS
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-2025
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
-Organizer of the mini-symposium 
-\family default
-\series default
-\shape slanted
-\size default
-\emph default
-\nospellcheck default
-\bar default
-\strikeout default
-\xout default
-\uuline default
-\uwave default
-\noun default
-\color inherit
-Special Functions with Applications in Number Theory and Combinatorics
-\family roman
-\series medium
-\shape up
-\size normal
-\emph off
-\nospellcheck off
-\bar no
-\strikeout off
-\xout off
-\uuline off
-\uwave off
-\noun off
-\color none
- at The Third Joint SIAM/CAIMS Annual Meeting,
- July 28—
-Aug.
- 1,
- Montr
-\begin_inset ERT
-status open
-
-\begin_layout Plain Layout
-
-\backslash
-'{e}
-\end_layout
-
+ July 10,
+ 2026 (MS143,
+ four talks).
+\begin_inset Newline newline
 \end_inset
 
-al,
+Third Joint SIAM/CAIMS Annual Meetings,
+ Montréal,
  QC,
- Canada
-\end_layout
-
-\end_inset
-</cell>
-</row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-2014–Present
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-
-\end_layout
-
-\end_inset
-</cell>
-<cell alignment="center" valignment="top" usebox="none">
-\begin_inset Text
-
-\begin_layout Plain Layout
-Reviewer for journals including:
- Journal of Number Theory,
- The Ramanujan Journal,
- Journal of Difference Equations and Applications,
- Journal of Symbolic Computations,
- etc.
+ July 28–August 1,
+ 2025.
 \end_layout
 
 \end_inset
@@ -13082,17 +12988,17 @@ Departmental and University Service
 <column alignment="left" valignment="top" width="0pt">
 <column alignment="left" valignment="top" width="0pt">
 <column alignment="left" valignment="top" width="0pt" varwidth="true">
-<row>
+<row interlinespace="1pt">
 <cell alignment="left" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-2026-Present
+2026–Present
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" usebox="none">
+<cell alignment="left" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -13104,16 +13010,24 @@ Departmental and University Service
 \end_inset
 
 
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset space ~
+\end_inset
+
+
 \end_layout
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" usebox="none">
+<cell alignment="left" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
 Elected member,
- Ad-hoc Committee on DKU Faculty Bylaws
+ Ad Hoc Committee on DKU Faculty Bylaws
 \begin_inset space \hfill{}
 \end_inset
 
@@ -13123,8 +13037,8 @@ Duke Kunshan University
 \end_inset
 </cell>
 </row>
-<row>
-<cell alignment="center" valignment="top" color="default" usebox="none">
+<row interlinespace="1pt">
+<cell alignment="left" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -13133,7 +13047,7 @@ Duke Kunshan University
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" color="default" usebox="none">
+<cell alignment="left" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -13142,11 +13056,12 @@ Duke Kunshan University
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" color="default" usebox="none">
+<cell alignment="left" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-Organizer of the Discrete Math Seminar
+Organizer,
+ Discrete Math Seminar
 \begin_inset space \hfill{}
 \end_inset
 
@@ -13156,8 +13071,8 @@ Duke Kunshan University
 \end_inset
 </cell>
 </row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
+<row interlinespace="1pt">
+<cell alignment="left" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -13166,7 +13081,7 @@ Duke Kunshan University
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" usebox="none">
+<cell alignment="left" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -13175,11 +13090,12 @@ Duke Kunshan University
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" usebox="none">
+<cell alignment="left" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-Member of 2024 Undergraduate Recruitment & Admissions Evaluation
+Evaluator,
+ Undergraduate Recruitment and Admissions
 \begin_inset space \hfill{}
 \end_inset
 
@@ -13189,8 +13105,8 @@ Duke Kunshan University
 \end_inset
 </cell>
 </row>
-<row>
-<cell alignment="center" valignment="top" usebox="none">
+<row interlinespace="1pt">
+<cell alignment="left" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -13199,7 +13115,7 @@ Duke Kunshan University
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" usebox="none">
+<cell alignment="left" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -13208,11 +13124,12 @@ Duke Kunshan University
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" usebox="none">
+<cell alignment="left" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-Organizer of the Number Theory Seminar
+Organizer,
+ Number Theory Seminar
 \begin_inset space \hfill{}
 \end_inset
 
@@ -13223,7 +13140,7 @@ Dalhousie University
 </cell>
 </row>
 <row>
-<cell alignment="center" valignment="top" usebox="none">
+<cell alignment="left" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -13232,7 +13149,7 @@ Dalhousie University
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" usebox="none">
+<cell alignment="left" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
@@ -13241,11 +13158,12 @@ Dalhousie University
 
 \end_inset
 </cell>
-<cell alignment="center" valignment="top" usebox="none">
+<cell alignment="left" valignment="top" usebox="none">
 \begin_inset Text
 
 \begin_layout Plain Layout
-Organizer of the Tea Time
+Organizer,
+ Department of Mathematics Tea Time
 \begin_inset space \hfill{}
 \end_inset
 
@@ -13262,7 +13180,7 @@ Tulane University
 
 \end_layout
 
-\begin_layout Subsubsection*
+\begin_layout Section*
 \noindent
 
 \series bold
@@ -13271,12 +13189,8 @@ Tulane University
 Student Mentoring,
  Advising,
  and Research Activities
-\end_layout
-
-\begin_layout Subsubsection*
-\noindent
 \begin_inset Note Note
-status open
+status collapsed
 
 \begin_layout Plain Layout
 \noindent
@@ -15011,26 +14925,72 @@ Umberal Calculsu
 
 \end_inset
 
-Undergraduate Academic Advisor @ DKU
+
 \end_layout
 
-\begin_layout Itemize
-Served as primary academic advisor for 
-\series bold
-29
-\series default
- students (Classes of 2022–2030).
-\end_layout
-
-\begin_layout Itemize
-Provide continuous guidance on course selection,
- career planning,
- and graduate school applications.
-\end_layout
-
-\begin_layout Subsubsection*
+\begin_layout Standard
 \noindent
-Undergraduate Signature Work (SW)
+\begin_inset Tabular
+<lyxtabular version="3" rows="6" columns="3">
+<features tabularvalignment="middle">
+<column alignment="left" valignment="top" width="11pheight%">
+<column alignment="left" valignment="top" width="0pt">
+<column alignment="left" valignment="top" width="0pt" varwidth="true">
+<row interlinespace="3pt">
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Academic Advising
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+\begin_inset space ~
+\end_inset
+
+
+\begin_inset space ~
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Served as primary advisor to 
+\series bold
+29 DKU undergraduates
+\series default
+ (Classes of 2022–2030).
+ Helped them plan coursework,
+ explore careers,
+ and apply to graduate school.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row interlinespace="3pt">
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Signature Work
+\series default
+
 \begin_inset Foot
 status collapsed
 
@@ -15040,29 +15000,88 @@ https://signature-work.dukekunshan.edu.cn/signature-work-overview/
 
 \end_inset
 
- (
-\begin_inset Formula $\cong$
-\end_inset
 
- Honor Thesis) Mentor @ DKU & Undergraduate Student Research Projects
 \end_layout
 
-\begin_layout Itemize
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
 Mentored 
 \series bold
-11 SW projects
+10 students
 \series default
- (Class of 2023–25) @DKU on topics ranging from Random Walks to Quantum Algorithms.
+ across 
+\series bold
+11 enrollments
+\series default
+ (2023–2025).
+ Projects ranged from random walks to quantum algorithms.
 \end_layout
 
-\begin_layout Itemize
-Undergraduate Student Research Highlights & Outcomes:
+\end_inset
+</cell>
+</row>
+<row interlinespace="3pt">
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Student coauthors
 \end_layout
 
-\begin_deeper
-\begin_layout Itemize
-Faculty mentor,
- DKU Summer Research Scholars program
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Coauthored four published papers [29,
+ 35,
+ 38,
+ 39] and two submitted manuscripts [41,
+ 42] with 
+\series bold
+seven DKU undergraduates
+\series default
+.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row interlinespace="3pt">
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Summer Research Scholars
+\series default
+
 \begin_inset Foot
 status collapsed
 
@@ -15072,36 +15091,109 @@ https://ugstudies.dukekunshan.edu.cn/student-summer-research-program/
 
 \end_inset
 
-,
- 2022,
- 2023 and 2026.
+
 \end_layout
 
-\begin_layout Itemize
-Research with DKU undergraduates led to four published papers in international journals (see items [29],
- [35],
- [38],
- [39] in Publications/Papers),
- or submitted manuscripts (see [41,
- 42]).
- 
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
 \end_layout
 
-\begin_layout Itemize
-Software Development:
- Directed the development of 2 Mathematica packages for Method of Brackets and Weakly Increasing Trees,
- leading to SW projects.
- 
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Served as faculty mentor at DKU in 2022,
+ 2023,
+ and 2026.
+ In 2026,
+ supervised Yihang Yin and Wangwei Zhao on Hankel determinants.
+ Yin coauthored [41],
+ and Zhao and Kehan Chen combined their results in [42].
 \end_layout
 
-\begin_layout Itemize
-International Collaboration:
- Co-mentored international research on Cyclotomic Polynomials with Prof.
- K.
- Dilcher (Dalhousie University).
+\end_inset
+</cell>
+</row>
+<row interlinespace="3pt">
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Research software
 \end_layout
 
-\end_deeper
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Supervised two Signature Work projects that produced 
+\emph on
+Mathematica
+\emph default
+ packages for the method of brackets and for weakly increasing trees on multisets.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Joint supervision
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Co-supervised an undergraduate project on cyclotomic polynomials with Karl Dilcher of Dalhousie University.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
 \begin_layout Section*
 \noindent
 
