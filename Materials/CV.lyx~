@@ -1232,7 +1232,7 @@ Huafei Sun
 \series bold
 \shape smallcaps
 \size large
-Grant Awarded
+Grants Awarded
 \end_layout
 
 \begin_layout Standard
@@ -2206,12 +2206,14 @@ Publications
 \begin_inset space \hspace*{\fill}
 \end_inset
 
-(While working on the projects,
- undergraduate students' 
-\bar under
-names
-\bar default
- are marked with underlines)
+(Underlining identifies coauthors who were undergraduates when the research was
+\end_layout
+
+\begin_layout Section*
+\noindent
+
+\size footnotesize
+conducted)
 \end_layout
 
 \begin_layout Subsection*
@@ -2621,7 +2623,7 @@ W.
  Zhao
 \bar default
 ,
- A Symbolic Approach to Two Half-Degree Phenomena in Hankel Determinants,
+ A symbolic approach to two half-degree phenomena in Hankel determinants,
  submitted for publication.
 \end_layout
 
@@ -2707,15 +2709,18 @@ L.
 \end_inset
 
 -binomial identities,
- To Appear in 
+ 
 \shape slanted
 Bull.
  Aust.
  Math.
  Soc
 \shape default
-.
- 
+.,
+ First View,
+ 1–11,
+ published online November 24,
+ 2026
 \end_layout
 
 \end_inset
@@ -3636,7 +3641,7 @@ J.
 \noun off
 \color none
 I.
- Gonzales,
+ Gonzalez,
  
 \family default
 \series bold
@@ -3713,7 +3718,7 @@ Open Math
  18
 \series default
  (2020),
- 983–955.
+ 983–995.
 \end_layout
 
 \end_inset
@@ -4566,7 +4571,7 @@ L.
 \noun off
 \color none
 I.
- Gonzales,
+ Gonzalez,
  K.
  Kohl,
  
@@ -6750,7 +6755,7 @@ Normally,
 
 \size scriptsize
 \emph on
-Nov..
+Nov.
  28
 \end_layout
 
@@ -6784,12 +6789,7 @@ R.
 \begin_inset space ~
 \end_inset
 
-China,
- Nov.
-\begin_inset space ~
-\end_inset
-
-28.
+China.
 \end_layout
 
 \end_inset
@@ -6933,7 +6933,7 @@ Identities Involving Central (
 
 \size scriptsize
 \emph on
-Mar..
+Mar.
  18
 \end_layout
 
@@ -12883,7 +12883,7 @@ Special Functions with Applications in Number Theory and Combinatorics
 \uwave off
 \noun off
 \color none
- at The SIAM Annual Meetings,
+ at The SIAM Annual Meeting,
  July 6–10,
  Cleveland,
  OH,
@@ -13000,8 +13000,8 @@ Special Functions with Applications in Number Theory and Combinatorics
 \uwave off
 \noun off
 \color none
- at The Third Joint SIAM/CAIMS Annual Meetings,
- July 27—
+ at The Third Joint SIAM/CAIMS Annual Meeting,
+ July 28—
 Aug.
  1,
  Montr
@@ -13112,7 +13112,8 @@ Departmental and University Service
 \begin_inset Text
 
 \begin_layout Plain Layout
-Ad-hoc Committee Member on DKU Faculty Bylaws
+Elected member,
+ Ad-hoc Committee on DKU Faculty Bylaws
 \begin_inset space \hfill{}
 \end_inset
 
@@ -13244,7 +13245,7 @@ Dalhousie University
 \begin_inset Text
 
 \begin_layout Plain Layout
-Organizer of the Tee Time
+Organizer of the Tea Time
 \begin_inset space \hfill{}
 \end_inset
 
@@ -13275,7 +13276,7 @@ Student Mentoring,
 \begin_layout Subsubsection*
 \noindent
 \begin_inset Note Note
-status collapsed
+status open
 
 \begin_layout Plain Layout
 \noindent
@@ -13288,7 +13289,7 @@ Undergraduate Academic Advisor @ DKU
 \begin_layout Plain Layout
 \noindent
 \begin_inset Tabular
-<lyxtabular version="3" rows="10" columns="5">
+<lyxtabular version="3" rows="11" columns="5">
 <features booktabs="true" islongtable="true" longtabularalignment="center">
 <column alignment="left" valignment="top" width="0pt">
 <column alignment="left" valignment="top" width="0pt">
@@ -13599,8 +13600,7 @@ Jiaqi Wang
 
 \begin_layout Plain Layout
 Baoguanyan Kang,
- Dalia Guerrero Flores,
- Lei Wu,
+ Dalia Guerrero Flores
 \end_layout
 
 \end_inset
@@ -13647,7 +13647,8 @@ Baoguanyan Kang,
 \begin_inset Text
 
 \begin_layout Plain Layout
-Jinggege Li,
+Lei Wu,
+ Jinggege Li,
  Rui Ling,
  Shengjie Bai,
  Yunjie Guo
@@ -13756,6 +13757,56 @@ Zidi Gao,
 </cell>
 </row>
 <row>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2030
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Dulgunn Bolor-Erdene,
+ Achintya Pasricha,
+ Adil Umar,
+ Mengting xu
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
 <cell alignment="center" valignment="top" usebox="none">
 \begin_inset Text
 
@@ -13778,7 +13829,7 @@ TOTAL
 \begin_inset Text
 
 \begin_layout Plain Layout
-25
+29
 \end_layout
 
 \end_inset
@@ -13834,7 +13885,7 @@ https://signature-work.dukekunshan.edu.cn/signature-work-overview/
 \begin_layout Plain Layout
 \noindent
 \begin_inset Tabular
-<lyxtabular version="3" rows="4" columns="5">
+<lyxtabular version="3" rows="5" columns="5">
 <features booktabs="true" islongtable="true" longtabularalignment="center">
 <column alignment="left" valignment="top" width="0pt">
 <column alignment="left" valignment="top" width="0pt">
@@ -14011,6 +14062,53 @@ Hongkai Zhu,
 </cell>
 </row>
 <row>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2025
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" color="default" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Hongkai Zhu
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
 <cell alignment="center" valignment="top" usebox="none">
 \begin_inset Text
 
@@ -14033,7 +14131,7 @@ TOTAL
 \begin_inset Text
 
 \begin_layout Plain Layout
-10
+11
 \end_layout
 
 \end_inset
@@ -14428,7 +14526,7 @@ Duanduan Wang
 \begin_inset Text
 
 \begin_layout Plain Layout
-[38] in the Publication section
+[39] in the Publication section
 \end_layout
 
 \end_inset
@@ -14493,7 +14591,7 @@ Hankel Determinants and Continued Fractions
 \begin_inset Text
 
 \begin_layout Plain Layout
-[39] in the Publication section
+[38] in the Publication section
 \end_layout
 
 \end_inset
@@ -14710,7 +14808,7 @@ Factorization of Large Primes
 \begin_inset Text
 
 \begin_layout Plain Layout
-2025
+2026
 \end_layout
 
 \end_inset
@@ -14854,9 +14952,9 @@ Undergraduate Academic Advisor @ DKU
 \begin_layout Itemize
 Served as primary academic advisor for 
 \series bold
-25
+29
 \series default
- students (Classes of 2022–2029).
+ students (Classes of 2022–2030).
 \end_layout
 
 \begin_layout Itemize
@@ -14887,9 +14985,9 @@ https://signature-work.dukekunshan.edu.cn/signature-work-overview/
 \begin_layout Itemize
 Mentored 
 \series bold
-10 SW projects
+11 SW projects
 \series default
- (Class of 2023–24) @DKU on topics ranging from Random Walks to Quantum Algorithms.
+ (Class of 2023–25) @DKU on topics ranging from Random Walks to Quantum Algorithms.
 \end_layout
 
 \begin_layout Itemize
@@ -14898,7 +14996,8 @@ Undergraduate Student Research Highlights & Outcomes:
 
 \begin_deeper
 \begin_layout Itemize
-Awarded Summer Research Program
+Faculty mentor,
+ DKU Summer Research Scholars program
 \begin_inset Foot
 status collapsed
 
@@ -14908,19 +15007,18 @@ https://ugstudies.dukekunshan.edu.cn/student-summer-research-program/
 
 \end_inset
 
- for the years 2022,
- 2023,
- and 2026.
- 
+,
+ 2022,
+ 2023 and 2026.
 \end_layout
 
 \begin_layout Itemize
-Peer-Reviewed Publications:
- Guided 5 students to co-author papers in international journals (see items [29],
+Research with DKU undergraduates led to four published papers in international journals (see items [29],
  [35],
  [38],
  [39] in Publications/Papers),
- or submitted for publication (see [41]).
+ or submitted manuscripts (see [41,
+ 42]).
  
 \end_layout
 
