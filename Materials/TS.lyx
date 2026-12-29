@@ -1,0 +1,2036 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+\usepackage[margin=0.94in,top=0.79in,bottom=0.83in,footskip=0.37in]{geometry}
+\usepackage{fontspec,unicode-math}
+\setmainfont{Latin Modern Roman}
+\setmathfont{Latin Modern Math}
+\IfFontExistsTF{Noto Serif CJK SC}{\newfontfamily\hanface{Noto Serif CJK SC}}{%
+  \IfFontExistsTF{Songti SC}{\newfontfamily\hanface{Songti SC}}{%
+    \IfFontExistsTF{SimSun}{\newfontfamily\hanface{SimSun}}{%
+      \newfontfamily\hanface{FandolSong-Regular.otf}}}}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{array,tabularx,booktabs}
+\usepackage{fancyhdr}
+\usepackage{tikz,titlesec}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdfauthor={Lin Jiu},pdftitle={Teaching and Mentoring Statement}}
+\definecolor{inkblue}{HTML}{233E56}
+\definecolor{muted}{HTML}{46545F}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\linespread{1.045}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\small\textcolor{muted}{Lin Jiu\enspace /\enspace Teaching and Mentoring Statement}}
+\fancyfoot[R]{\small\textcolor{muted}{January 2027\qquad\thepage}}
+\newcounter{stmtsection}
+\newcommand{\sectionhead}[1]{\par\vspace{4pt}\stepcounter{stmtsection}\pdfbookmark[1]{#1}{sec.\arabic{stmtsection}}{\fontsize{13.0}{15.8}\selectfont\bfseries\color{inkblue}#1\par}\nobreak\vspace{1pt}}
+\newcommand{\affiliation}[1]{\addlinespace[3pt]\multicolumn{3}{@{}l}{\bfseries\color{inkblue}#1}\\*[1pt]}
+\newenvironment{awardlist}{\begin{list}{\textbullet}{%
+  \setlength{\leftmargin}{1.35em}\setlength{\labelsep}{0.55em}%
+  \setlength{\topsep}{2pt}\setlength{\itemsep}{3pt}\setlength{\parsep}{0pt}}}{\end{list}}
+\definecolor{instructorblue}{HTML}{005F83}
+\definecolor{courseochre}{HTML}{B55617}
+\definecolor{gridline}{HTML}{D4DFE6}
+\titleformat{\section}[hang]{\fontsize{15}{18}\selectfont\bfseries\color{inkblue}}{Appendix~\thesection.}{0.4em}{}
+\titlespacing*{\section}{0pt}{0pt}{7pt}
+\newcommand{\sectionbreak}{\clearpage}
+\makeatletter
+\def\toclevel@section{0}
+\makeatother
+% The right-hand dialogue is included automatically at the end of the passage.
+\definecolor{dialoguewash}{HTML}{ECF4F4}
+\definecolor{dialogueink}{HTML}{165B60}
+\definecolor{dialoguerule}{HTML}{448280}
+\newsavebox{\dialoguepanel}
+\newcommand{\speaker}[1]{\textcolor{dialogueink}{\bfseries #1}\enspace}
+\newcommand{\analectsdialogue}{%
+  \begingroup
+  \setlength{\fboxsep}{0pt}%
+  \sbox{\dialoguepanel}{\colorbox{dialoguewash}{%
+    \hspace{11pt}\begin{minipage}[c]{\dimexpr.395\linewidth-21pt\relax}
+      \raggedright\fontsize{10}{12}\selectfont
+      \vspace{9pt}%
+      \speaker{Zilu}Should I act on what I learn right away?\par\vspace{3pt}%
+      \speaker{Confucius}Shouldn’t you consult your father and elder brothers first?\par\vspace{3pt}%
+      \speaker{Ran You}Should I act on what I learn right away?\par\vspace{3pt}%
+      \speaker{Confucius}Yes, right away.\par\vspace{6pt}%
+      {\fontsize{9}{11}\selectfont\color{muted}Adapted from the \emph{Analects}, 11.22\par}%
+      \vspace{8pt}%
+    \end{minipage}\hspace{10pt}}}%
+  \hbox{\rlap{\usebox{\dialoguepanel}}%
+  {\color{dialoguerule}\rule[-\dp\dialoguepanel]{1.7pt}{\dimexpr\ht\dialoguepanel+\dp\dialoguepanel\relax}}%
+  \kern\dimexpr\wd\dialoguepanel-1.7pt\relax}%
+  \endgroup}
+\newenvironment{teachingpassage}{%
+  \par\noindent\begin{minipage}[c]{.555\linewidth}%
+  \setlength{\parskip}{5pt}\setlength{\emergencystretch}{1em}\hyphenpenalty=10000\relax%
+}{\end{minipage}\hfill\analectsdialogue\par\vspace{4pt}}
+% Mentoring sidebar. The title and three prompts are in the main text.
+\newcommand{\mentoringbox}[1]{%
+  \begingroup
+  \setlength{\fboxsep}{0pt}%
+  \sbox{\dialoguepanel}{\colorbox{dialoguewash}{%
+    \hspace{11pt}\begin{minipage}[c]{\dimexpr.395\linewidth-21pt\relax}
+      \raggedright\fontsize{10}{12}\selectfont
+      \vspace{9pt}%
+      #1\par\vspace{9pt}%
+    \end{minipage}\hspace{10pt}}}%
+  \hbox{\rlap{\usebox{\dialoguepanel}}%
+  {\color{dialoguerule}\rule[-\dp\dialoguepanel]{1.7pt}{\dimexpr\ht\dialoguepanel+\dp\dialoguepanel\relax}}%
+  \kern\dimexpr\wd\dialoguepanel-1.7pt\relax}%
+  \endgroup}
+\newcommand{\phead}[1]{{\color{dialogueink}\fontsize{10.65}{13}\selectfont\bfseries #1\par}\vspace{5pt}}
+\newcommand{\mleftstart}{\par\noindent\begin{minipage}[c]{.565\linewidth}%
+  \setlength{\parskip}{5pt}\setlength{\emergencystretch}{1em}\hyphenpenalty=10000\relax}
+\newcommand{\mleftstop}{\end{minipage}\hfill}
+\newcommand{\mentoringprompts}[4]{%
+\mentoringbox{%
+\phead{#1}
+\speaker{Observe}#2\par\vspace{5pt}%
+\speaker{Prove}#3\par\vspace{5pt}%
+\speaker{Extend}#4}}
+\end_preamble
+\use_default_options true
+\maintain_unincluded_children no
+\language american
+\language_package default
+\inputencoding utf8
+\fontencoding auto
+\font_roman "default" "Latin Modern Roman"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family rmdefault
+\use_non_tex_fonts true
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format pdf4
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize 11
+\spacing single
+\use_hyperref false
+\papersize letterpaper
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 0
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 0
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begingroup
+\backslash
+setlength{
+\backslash
+parskip}{4.25pt}
+\backslash
+linespread{1.010}
+\backslash
+selectfont
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+begin{center}
+\end_layout
+
+\begin_layout Plain Layout
+{
+\backslash
+LARGE
+\backslash
+bfseries
+\backslash
+color{inkblue} Teaching and Mentoring Statement
+\backslash
+par}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+vspace{2pt}
+\end_layout
+
+\begin_layout Plain Layout
+{
+\backslash
+normalsize Lin Jiu
+\backslash
+enspace 
+\backslash
+textbar
+\backslash
+enspace Duke Kunshan University
+\backslash
+enspace 
+\backslash
+textbar
+\backslash
+enspace January 2027
+\backslash
+par}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+vspace{7pt}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+begin{minipage}{0.86
+\backslash
+linewidth}
+\backslash
+small
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+begin{tabular*}{
+\backslash
+linewidth}{@{}l@{
+\backslash
+hspace{1em}}l@{
+\backslash
+extracolsep{
+\backslash
+fill}}r@{}}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+textbf{Neo} & “But if you already know, how can I make a choice?” &
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+textbf{The Oracle} & “
+\backslash
+ldots
+\backslash
+ You're here to try to understand why you made it.” &
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+end{tabular*}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+vspace{1pt}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+raggedleft
+\backslash
+textcolor{muted}{---
+\backslash
+emph{The Matrix Reloaded} (2003)}
+\backslash
+par
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+end{minipage}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+end{center}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+sectionhead{If AI already knows the answer, why do we still need to learn mathematics?}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The Oracle already knows what Neo will choose. Neo still has to understand why. Even if AI gave my students a correct answer every time, they would still need to exercise their own mathematical judgment. I teach mathematics so that they can explain why a method works, recognize what it assumes, and decide for themselves when a different approach is needed.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Choosing a method.
+\series default
+ In 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+href{https://jiulin90.github.io/Interactive/integration-method.html
+\backslash
+#compare}{
+\backslash
+textcolor{instructorblue}{
+\backslash
+textit{
+\end_layout
+
+\end_inset
+
+Choose the Integration Method
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}}}
+\end_layout
+
+\end_inset
+
+, a lab I designed for Introductory Calculus
+\begin_inset space ~
+\end_inset
+
+II (MATH
+\begin_inset space ~
+\end_inset
+
+101B), students decide how to begin each of fifteen integrals without evaluating a single one. The first two are 
+\begin_inset Formula $\int xe^x\,dx$
+\end_inset
+
+ and 
+\begin_inset Formula $\int xe^{x^2}\,dx$
+\end_inset
+
+. For the first, integration by parts is a natural choice. In the second, differentiating the exponent gives 
+\begin_inset Formula $2x$
+\end_inset
+
+, so the factor 
+\begin_inset Formula $x$
+\end_inset
+
+ outside the exponential makes substitution attractive. Students write down only the method and the first step. I want to hear why changing one exponent changes their choice.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Checking an answer.
+\series default
+ In the 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+href{https://jiulin90.github.io/Interactive/differentiation-game.html}{
+\backslash
+textcolor{instructorblue}{
+\backslash
+textit{
+\end_layout
+
+\end_inset
+
+Differentiation Game
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}}}
+\end_layout
+
+\end_inset
+
+ for Introductory Calculus
+\begin_inset space ~
+\end_inset
+
+I (MATH
+\begin_inset space ~
+\end_inset
+
+101A), one student designs a problem, another solves it, and a third checks the solution. Suppose someone proposes 
+\begin_inset Formula $2x\sin x$
+\end_inset
+
+ as the derivative of 
+\begin_inset Formula $(x^2+3)\sin x$
+\end_inset
+
+. Near zero the original function behaves like 
+\begin_inset Formula $3x$
+\end_inset
+
+, so its slope at zero is 
+\begin_inset Formula $3$
+\end_inset
+
+. The proposed derivative gives 
+\begin_inset Formula $0$
+\end_inset
+
+. I want students to be able to challenge an answer this way whether it comes from a classmate, an AI tool, or me.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+sectionhead{A commitment to responsive teaching}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begin{teachingpassage}
+\end_layout
+
+\end_inset
+
+If I ask students to justify their choice of method, I owe them the same care in choosing how I teach.
+\end_layout
+
+\begin_layout Standard
+Why two answers to the same question? Confucius explains to Gongxi Hua that Zilu rushes ahead while Ran
+\begin_inset space ~
+\end_inset
+
+You holds back.
+\end_layout
+
+\begin_layout Standard
+I translate 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\backslash
+hanface{}
+\end_layout
+
+\end_inset
+
+因材施教
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+ as “tailoring instruction to the individual learner.” What if the same student asks me the same question a week later? A hint that once helped them take the next step may now take that step away.
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+end{teachingpassage}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+I must be willing to revise my understanding of a student as readily as I revise a lesson.
+\emph default
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Where to spend the next ten minutes.
+\series default
+ At Tulane, Long Calculus spread Calculus I over two semesters, while Consolidated Calculus built on prior experience. In seven-week courses such as Calculus (MATH
+\begin_inset space ~
+\end_inset
+
+105) at Duke Kunshan University (DKU), I need to find out quickly where a student is stuck. A student who understands secant slopes may struggle to simplify a difference quotient. I ask to see the last line the student can justify before deciding whether to revisit factoring, discuss the limit, or wait.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+When to change the next lesson.
+\series default
+ Reading 38 exit tickets in Multivariable Calculus (MATH
+\begin_inset space ~
+\end_inset
+
+201), I found that several students wondered why a position vector could be perpendicular to its derivative. Their questions suggested a new exercise. Move a circle centered at the origin one unit to the right. The velocity vectors stay the same. Where are position and velocity still perpendicular? Their questions made me reconsider why I had placed the origin at the center in the first place.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par
+\backslash
+endgroup
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Newpage newpage
+\end_inset
+
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+sectionhead{Teaching achievements and recognition}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begin{awardlist}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+item{}
+\end_layout
+
+\end_inset
+
+
+\series bold
+2026 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+enspace
+\end_layout
+
+\end_inset
+
+ Third prize, Teaching in the Era of AI.
+\series default
+ I received a research grant of RMB
+\begin_inset space ~
+\end_inset
+
+3,000 at DKU's Division of Natural and Applied Sciences faculty retreat, where I presented the differentiation game and my use of exit tickets.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+item{}
+\end_layout
+
+\end_inset
+
+
+\series bold
+2023–2024 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+enspace
+\end_layout
+
+\end_inset
+
+ Faculty Learning Community Grant.
+\series default
+ I joined colleagues from across DKU to compare teaching practices through the Center for Teaching and Learning.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+item{}
+\end_layout
+
+\end_inset
+
+
+\series bold
+2022 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+enspace
+\end_layout
+
+\end_inset
+
+ Gradescope Research Project Grant (US$2,000).
+\series default
+ I studied the use of Gradescope in mathematics courses with support from DKU's Center for Teaching and Learning.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+item{}
+\end_layout
+
+\end_inset
+
+
+\series bold
+2013 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+enspace
+\end_layout
+
+\end_inset
+
+ Excellent Graduate Student Teacher.
+\series default
+ Department of Mathematics, Tulane University.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+end{awardlist}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Course design.
+\series default
+ I designed Advanced Introduction to Probability with Financial Mathematics in mind. In Linear Algebra, I am developing a sequence that begins with matrices. I want students to recognize a familiar dot product in each entry when they first multiply two matrices.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Teaching with technology.
+\series default
+ In my AI Study Reports, students pursue a mathematical question through a conversation with an AI tool and write their own conclusion. In one sample report, a graph suggests a limit. The follow-up question asks how we can rule out a spike between plotted points. A bound on the function settles what the graph alone cannot show. I have also led DKU workshops on using MaxHub for hybrid teaching and WeBWorK for mathematics homework.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+sectionhead{Undergraduate research and mentoring}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+I began my first paper in my second semester at Beijing Institute of Technology, in spring 2005. That work with Huafei Sun appeared in 2007 as 
+\emph on
+On minimal homothetical hypersurfaces
+\emph default
+ (CV
+\begin_inset space ~
+\end_inset
+
+2). I want my students to have an early chance to work on a question whose answer I would like to know myself.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mleftstart
+\end_layout
+
+\end_inset
+
+
+\series bold
+Summer Research Scholars.
+\series default
+ I mentored students at DKU in 2022, 2023, and 2026. In our 2026 project on Hankel determinants, students could begin by computing small examples in SageMath or Mathematica.
+\end_layout
+
+\begin_layout Standard
+In a research meeting, I sometimes know how I would take the next step in a proof. The harder judgment is whether to say so. I give students time to develop an argument of their own.
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mleftstop
+\backslash
+mentoringprompts{
+\end_layout
+
+\end_inset
+
+Who asks the next question?
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}{
+\end_layout
+
+\end_inset
+
+What pattern do you see in the leading coefficients?
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}{
+\end_layout
+
+\end_inset
+
+Which part of that pattern can you prove?
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}{
+\end_layout
+
+\end_inset
+
+What question would you pursue next?
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\backslash
+par
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Research with undergraduate coauthors.
+\series default
+ Five published papers grew out of collaborations with undergraduates (CV
+\begin_inset space ~
+\end_inset
+
+7, 29, 35, 38, 39), four of them with DKU students. The 2026 summer project led to two submitted manuscripts. Yihang Yin and I studied Hankel determinants and Jacobi continued fractions (CV
+\begin_inset space ~
+\end_inset
+
+41). With Kehan Chen and Wangwei Zhao, I investigated two half-degree phenomena in Hankel determinants (CV
+\begin_inset space ~
+\end_inset
+
+42).
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Advising and Signature Work.
+\series default
+ I have served as primary academic advisor to 29 DKU undergraduates and mentored 10 students across 11 enrollments in Signature Work, DKU's undergraduate capstone. Two projects produced Mathematica packages for the method of brackets and for weakly increasing trees.
+\end_layout
+
+\begin_layout Standard
+Students present work in progress at the Discrete Math Seminar I organize. In 2024, Karl Dilcher and I also co-mentored two undergraduates at Dalhousie on cyclotomic polynomials.
+\end_layout
+
+\begin_layout Standard
+
+\emph on
+When a student asks a question I had not thought to ask, I know it is time to follow their lead.
+\emph default
+
+\end_layout
+
+\begin_layout Section
+\start_of_appendix
+Teaching Experience
+\end_layout
+
+\begin_layout Standard
+My teaching record spans 
+\series bold
+29 regular course sections
+\series default
+ at three universities. This spring I teach Introductory Calculus II (MATH
+\begin_inset space ~
+\end_inset
+
+101B) and Complex Analysis (MATH
+\begin_inset space ~
+\end_inset
+
+307) at DKU.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+sectionhead{Regular courses}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begingroup
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+small
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+setlength{
+\backslash
+tabcolsep}{4pt}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+renewcommand{
+\backslash
+arraystretch}{1.17}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+begin{tabularx}{
+\backslash
+linewidth}{@{}l>{
+\backslash
+raggedright
+\backslash
+arraybackslash}X>{
+\backslash
+raggedright
+\backslash
+arraybackslash}p{2.18in}@{}}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+toprule
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+textbf{Course} & 
+\backslash
+textbf{Title} & 
+\backslash
+textbf{Terms or sections}
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+midrule
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+affiliation{Duke Kunshan University}
+\end_layout
+
+\begin_layout Plain Layout
+MATH 101A & Introductory Calculus I: Differentiation & Fall 2026 (with lab instruction)
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+MATH 101B & Introductory Calculus II: Integration & Spring 2027 (with lab instruction)
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+MATH 105 & Calculus & 2020--2023 (5 sections)
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+MATH 201 & Multivariable Calculus & 2020--2026 (4 sections)
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+MATH 202 & Linear Algebra & Fall 2023 and Fall 2026
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+MATH 205 & Probability and Statistics & Spring 2021 and Spring 2023
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+MATH 301 & Advanced Introduction to Probability & 2021--2023 (4 sections)
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+MATH 306 & Number Theory & Fall 2021 and Fall 2022
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+MATH 307 & Complex Analysis & Fall 2024 and Spring 2027
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+affiliation{Dalhousie University}
+\end_layout
+
+\begin_layout Plain Layout
+MATH 1030 & Matrix Theory and Linear Algebra I & Summer 2019
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+MATH 3080 & Complex Variables & Winter 2019
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+affiliation{Tulane University}
+\end_layout
+
+\begin_layout Plain Layout
+MATH 1160 & Long Calculus II & Summer 2014 and Spring 2016
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+MATH 1210 & Calculus I & Spring 2015
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+MATH 1310 & Consolidated Calculus & Fall 2015
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+bottomrule
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+end{tabularx}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+endgroup
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+sectionhead{Mini-term, reading, and independent study courses}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begingroup
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+small
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+setlength{
+\backslash
+tabcolsep}{4pt}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+renewcommand{
+\backslash
+arraystretch}{1.21}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+begin{tabularx}{
+\backslash
+linewidth}{@{}l>{
+\backslash
+raggedright
+\backslash
+arraybackslash}Xl@{}}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+toprule
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+textbf{Course} & 
+\backslash
+textbf{Title} & 
+\backslash
+textbf{Term}
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+midrule
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+affiliation{Duke Kunshan University}
+\end_layout
+
+\begin_layout Plain Layout
+MINITERM 102 & Experimental Mathematics and Symbolic Computation & Spring 2023
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+INDSTU 391 & Introduction to Advanced Probability & Fall 2026
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+INDSTU 391 & Introduction to Algebraic Geometry & Fall 2022
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+INDSTU 391 & Variational Quantum Algorithms & Spring 2022
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+INDSTU 391 & Riemann Zeta-Function & Fall 2021
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+INDSTU 391 & Quantum Algorithm & Fall 2021
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+INDSTU 391 & Combinatorics & Fall 2021
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+affiliation{Dalhousie University}
+\end_layout
+
+\begin_layout Plain Layout
+MATH 6200 & Integer Partitions and 
+\backslash
+(q
+\backslash
+)-Series & Winter 2025
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+bottomrule
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+end{tabularx}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+endgroup
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Student Evaluations and Teaching Development
+\end_layout
+
+\begin_layout Standard
+In 2015, a calculus student at Tulane wished I had asked for feedback more often during class. In 2019, a Dalhousie student explained that having lecture notes made it easier to follow the mathematics on the board. At DKU, I leave space in my handouts for students to work through examples. I use exit tickets to decide what to revisit in class. In 2026, a student in MATH
+\begin_inset space ~
+\end_inset
+
+101A described using those same tickets to decide what to review.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+sectionhead{DKU ratings by teaching year (five-point scale)}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+From 2020 to 2026, my mean instructor rating at DKU rose from 
+\series bold
+4.33 to 4.69
+\series default
+. The mean rating for overall course quality rose from 
+\series bold
+4.16 to 4.58
+\series default
+.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begingroup
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+centering
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+begin{tikzpicture}[x=0.01
+\backslash
+linewidth,y=0.945pt,font=
+\backslash
+small,inner sep=1pt,outer sep=0pt]
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[use as bounding box] (0,-21) rectangle (100,176);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[gridline,line width=0.42pt] (7,0) -- (99,0);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=east,text=muted] at (5.6,0) {3.50};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[gridline,line width=0.42pt] (7,23) -- (99,23);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=east,text=muted] at (5.6,23) {3.75};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[gridline,line width=0.42pt] (7,46) -- (99,46);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=east,text=muted] at (5.6,46) {4.00};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[gridline,line width=0.42pt] (7,69) -- (99,69);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=east,text=muted] at (5.6,69) {4.25};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[gridline,line width=0.42pt] (7,92) -- (99,92);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=east,text=muted] at (5.6,92) {4.50};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[gridline,line width=0.42pt] (7,115) -- (99,115);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=east,text=muted] at (5.6,115) {4.75};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[gridline,line width=0.42pt] (7,138) -- (99,138);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=east,text=muted] at (5.6,138) {5.00};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[text=inkblue] at (10,-12) {2020};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[text=inkblue] at (26.8,-12) {2021};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[text=inkblue] at (43.6,-12) {2022};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[text=inkblue] at (60.4,-12) {2023};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[text=inkblue] at (77.2,-12) {2024};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[text=inkblue] at (94,-12) {2026};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[instructorblue,line width=1.55pt] (19,164) -- (24,164);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+filldraw[fill=instructorblue,draw=white,line width=0.7pt] (21.5,164) circle[radius=3.45pt];
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=west,text=inkblue] at (25,164) {Instructor mean (five items)};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[instructorblue,line width=1.55pt,line join=round] (10,76.698) -- (26.8,65.183) -- (43.6,87.5188) -- (60.4,89.8357) -- (77.2,108.6476) -- (94,109.8221);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+filldraw[fill=instructorblue,draw=white,line width=0.7pt] (10,76.698) circle[radius=3.45pt];
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[text=instructorblue,font=
+\backslash
+small
+\backslash
+bfseries] at (10,87.698) {4.33};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+filldraw[fill=instructorblue,draw=white,line width=0.7pt] (26.8,65.183) circle[radius=3.45pt];
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+filldraw[fill=instructorblue,draw=white,line width=0.7pt] (43.6,87.5188) circle[radius=3.45pt];
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+filldraw[fill=instructorblue,draw=white,line width=0.7pt] (60.4,89.8357) circle[radius=3.45pt];
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+filldraw[fill=instructorblue,draw=white,line width=0.7pt] (77.2,108.6476) circle[radius=3.45pt];
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+filldraw[fill=instructorblue,draw=white,line width=0.7pt] (94,109.8221) circle[radius=3.45pt];
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[text=instructorblue,font=
+\backslash
+small
+\backslash
+bfseries] at (94,120.822) {4.69};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[courseochre,line width=1.55pt] (60,164) -- (65,164);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=white,fill=courseochre,line width=0.7pt] (62.5,164) ++(0pt,4.2pt) -- ++(4.2pt,-4.2pt) -- ++(-4.2pt,-4.2pt) -- ++(-4.2pt,4.2pt) -- cycle;
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=west,text=inkblue] at (66,164) {Overall course quality};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[courseochre,line width=1.55pt,line join=round] (10,61.0204) -- (26.8,47.9167) -- (43.6,83.2381) -- (60.4,72.4158) -- (77.2,85.4286) -- (94,98.9);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=white,fill=courseochre,line width=0.7pt] (10,61.0204) ++(0pt,4.2pt) -- ++(4.2pt,-4.2pt) -- ++(-4.2pt,-4.2pt) -- ++(-4.2pt,4.2pt) -- cycle;
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[text=courseochre,font=
+\backslash
+small
+\backslash
+bfseries] at (10,50.020) {4.16};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=white,fill=courseochre,line width=0.7pt] (26.8,47.9167) ++(0pt,4.2pt) -- ++(4.2pt,-4.2pt) -- ++(-4.2pt,-4.2pt) -- ++(-4.2pt,4.2pt) -- cycle;
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=white,fill=courseochre,line width=0.7pt] (43.6,83.2381) ++(0pt,4.2pt) -- ++(4.2pt,-4.2pt) -- ++(-4.2pt,-4.2pt) -- ++(-4.2pt,4.2pt) -- cycle;
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=white,fill=courseochre,line width=0.7pt] (60.4,72.4158) ++(0pt,4.2pt) -- ++(4.2pt,-4.2pt) -- ++(-4.2pt,-4.2pt) -- ++(-4.2pt,4.2pt) -- cycle;
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=white,fill=courseochre,line width=0.7pt] (77.2,85.4286) ++(0pt,4.2pt) -- ++(4.2pt,-4.2pt) -- ++(-4.2pt,-4.2pt) -- ++(-4.2pt,4.2pt) -- cycle;
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=white,fill=courseochre,line width=0.7pt] (94,98.9) ++(0pt,4.2pt) -- ++(4.2pt,-4.2pt) -- ++(-4.2pt,-4.2pt) -- ++(-4.2pt,4.2pt) -- cycle;
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[text=courseochre,font=
+\backslash
+small
+\backslash
+bfseries] at (94,87.900) {4.58};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+end{tikzpicture}
+\backslash
+par
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+endgroup
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+sectionhead{Survey responses and ratings}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begingroup
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+small
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+renewcommand{
+\backslash
+arraystretch}{1.18}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+setlength{
+\backslash
+tabcolsep}{2.5pt}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+begin{tabular*}{
+\backslash
+linewidth}{@{
+\backslash
+extracolsep{
+\backslash
+fill}}lrrrrr@{}}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+toprule
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+textbf{Year} & 
+\backslash
+textbf{Sections} & 
+\backslash
+textbf{Responses / enrolled} & 
+\backslash
+textbf{Response rate} & 
+\backslash
+textbf{Instructor mean} & 
+\backslash
+textbf{Course quality}
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+midrule
+\end_layout
+
+\begin_layout Plain Layout
+2020 & 2 & 49 / 76 & 64.5
+\backslash
+% & 4.33 & 4.16
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+2021 & 4 & 48 / 81 & 59.3
+\backslash
+% & 4.21 & 4.02
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+2022 & 6 & 84 / 138 & 60.9
+\backslash
+% & 4.45 & 4.40
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+2023 & 4 & 101 / 165 & 61.2
+\backslash
+% & 4.48 & 4.29
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+2024 & 1 & 7 / 15 & 46.7
+\backslash
+% & 4.68 & 4.43
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+2026 & 3 & 80 / 105 & 76.2
+\backslash
+% & 4.69 & 4.58
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+midrule
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+textbf{Pooled} & 
+\backslash
+textbf{20} & 
+\backslash
+textbf{369 / 580} & 
+\backslash
+textbf{63.6
+\backslash
+%} & 
+\backslash
+textbf{4.47} & 
+\backslash
+textbf{4.33}
+\backslash
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+bottomrule
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+end{tabular*}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+endgroup
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Encouragement to participate in class showed the largest gain among the five instructor items, rising from 
+\series bold
+3.88 in 2020
+\series default
+ to 
+\series bold
+4.56 in 2026
+\series default
+.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Measures.
+\series default
+ I pooled responses across sections for each item, then gave equal weight to clarity, participation, classroom atmosphere, feedback, and access to help. Students rated course quality separately from 1 (very poor) to 5 (excellent).
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Coverage.
+\series default
+ DKU changed forms in fall 2021. I matched the five items across forms. Course mix and response rates varied. The 2024 results reflect seven responses from one section. Totals exclude two 2023 sections with no responses or reported enrollment.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Section
+Sampled Course Syllabi and Evaluations
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document
