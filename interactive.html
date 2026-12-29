@@ -22,9 +22,23 @@ title: Interactive Math
   .math-activity .links { display: flex; gap: .5rem 1.1rem; align-items: baseline; flex-wrap: wrap; }
   .math-activity .notes { font-size: .94rem; }
   @media (max-width: 925px) { .math-activity { grid-template-columns: 1fr; gap: 1.5rem; } }
+
+  .math-activity[id] { scroll-margin-top: 1.5rem; }
+  .math-activity + .math-activity { border-top: 1px solid #d4dfea; padding-top: 2.25rem; }
+  .math-activity a:focus-visible { outline: 3px solid #b45b10; outline-offset: 4px; }
+  .math-activity .integral-pair { display: grid; grid-template-columns: 1fr 1fr; align-items: center;
+    background: #f2f6fa; border: 1px solid #cfdae5; border-radius: 4px; color: #173c61;
+    container-type: inline-size; aspect-ratio: 2.35; text-decoration: none; }
+  .math-activity .integral-pair:hover { background: #e9f1f9; border-color: #7496b5; }
+  .integral-pair .integral { display: grid; justify-items: center; align-items: center; gap: 3cqi; grid-template-rows: 1.2rem 10.5cqi;
+    padding: 1.5cqi 0 2.5cqi; line-height: 1; font-size: 1.35rem; font-size: 6.5cqi; }
+  .integral-pair .integral + .integral { border-left: 1px solid #bdcedd; }
+  .integral-pair .row-number { font: 600 .82rem/1.2 system-ui, sans-serif; letter-spacing: .04em; color: #526477; }
+  .integral-pair math { font-family: 'Cambria Math', 'STIX Two Math', 'DejaVu Math TeX Gyre', serif; }
+  .integral-pair .exponent { color: #007052; }
 </style>
 
-<article class="math-activity">
+<article class="math-activity" id="differentiation-game">
   <div>
     <p class="course">MATH 101A &nbsp;·&nbsp; Differentiation</p>
     <h2><a href="Interactive/differentiation-game.html">Differentiation Game</a></h2>
@@ -42,5 +56,38 @@ title: Interactive Math
     <img src="Interactive/differentiation-game.jpg" width="1182" height="665"
          alt="Five cloth bags with differentiation rules and instructions clipped to the front.">
     <figcaption>The paper version of the game. Each bag holds the function cards.</figcaption>
+  </figure>
+</article>
+
+<article class="math-activity" id="integration-method">
+  <div>
+    <p class="course">MATH 101B &nbsp;·&nbsp; Integration</p>
+    <h2><a href="Interactive/integration-method.html">Choose the Integration Method</a></h2>
+    <p>Change the exponent from <i>x</i> to <i>x</i>². Would you still use the same method?</p>
+    <p>In this online version of my Week 6 lab, choose a direct formula, substitution,
+      or integration by parts for each of 15 integrals. Give just the first step,
+      then compare similar integrals and explain what guided your choice.</p>
+    <div class="links">
+      <a class="play" href="Interactive/integration-method.html">Try the lab &nbsp;→</a>
+      <a class="notes" href="Interactive/integration-method.html#classroom">Classroom materials</a>
+    </div>
+  </div>
+  <figure>
+    <a class="integral-pair" href="Interactive/integration-method.html#compare"
+       aria-label="Compare the integrals of x times e to the x and x times e to the power x squared, with respect to x">
+      <span class="integral">
+        <span class="row-number">Row 1</span>
+        <math display="block"><mrow><mo>∫</mo><mspace width=".15em"/><mi>x</mi><mspace width=".12em"/>
+          <msup><mi>e</mi><mi class="exponent">x</mi></msup>
+          <mspace width=".2em"/><mi mathvariant="normal">d</mi><mi>x</mi></mrow></math>
+      </span>
+      <span class="integral">
+        <span class="row-number">Row 2</span>
+        <math display="block"><mrow><mo>∫</mo><mspace width=".15em"/><mi>x</mi><mspace width=".12em"/>
+          <msup><mi>e</mi><msup class="exponent"><mi>x</mi><mn>2</mn></msup></msup>
+          <mspace width=".2em"/><mi mathvariant="normal">d</mi><mi>x</mi></mrow></math>
+      </span>
+    </a>
+    <figcaption><a href="Interactive/integration-method.html#compare">Compare the opening pair &nbsp;→</a></figcaption>
   </figure>
 </article>
