@@ -36,9 +36,6 @@
 \newcounter{stmtsection}
 \newcommand{\sectionhead}[1]{\par\vspace{4pt}\stepcounter{stmtsection}\pdfbookmark[1]{#1}{sec.\arabic{stmtsection}}{\fontsize{13.0}{15.8}\selectfont\bfseries\color{inkblue}#1\par}\nobreak\vspace{1pt}}
 \newcommand{\affiliation}[1]{\addlinespace[3pt]\multicolumn{3}{@{}l}{\bfseries\color{inkblue}#1}\\*[1pt]}
-\newenvironment{awardlist}{\fontsize{10.6}{13.2}\selectfont\begin{list}{\textbullet}{%
-  \setlength{\leftmargin}{1.35em}\setlength{\labelsep}{0.55em}%
-  \setlength{\topsep}{2pt}\setlength{\itemsep}{3pt}\setlength{\parsep}{0pt}}}{\end{list}}
 \definecolor{instructorblue}{HTML}{005F83}
 \definecolor{courseochre}{HTML}{B55617}
 \definecolor{gridline}{HTML}{D4DFE6}
@@ -48,58 +45,24 @@
 \makeatletter
 \def\toclevel@section{0}
 \makeatother
-% The right-hand dialogue is included automatically at the end of the passage.
-\definecolor{dialoguewash}{HTML}{ECF4F4}
-\definecolor{dialogueink}{HTML}{165B60}
-\definecolor{dialoguerule}{HTML}{448280}
-\newsavebox{\dialoguepanel}
-\newcommand{\speaker}[1]{\textcolor{dialogueink}{\bfseries #1}\enspace}
-\newcommand{\analectsdialogue}{%
-  \begingroup
-  \setlength{\fboxsep}{0pt}%
-  \sbox{\dialoguepanel}{\colorbox{dialoguewash}{%
-    \hspace{11pt}\begin{minipage}[c]{\dimexpr.395\linewidth-21pt\relax}
-      \raggedright\fontsize{10}{12}\selectfont
-      \vspace{9pt}%
-      \speaker{Zilu}Should I act on what I learn right away?\par\vspace{3pt}%
-      \speaker{Confucius}Shouldn't you consult your father and elder brothers first?\par\vspace{3pt}%
-      \speaker{Ran You}Should I act on what I learn right away?\par\vspace{3pt}%
-      \speaker{Confucius}Yes, right away.\par\vspace{6pt}%
-      {\fontsize{9}{11}\selectfont\color{muted}Adapted from the \emph{Analects}, 11.22\par}%
-      \vspace{8pt}%
-    \end{minipage}\hspace{10pt}}}%
-  \hbox{\rlap{\usebox{\dialoguepanel}}%
-  {\color{dialoguerule}\rule[-\dp\dialoguepanel]{1.7pt}{\dimexpr\ht\dialoguepanel+\dp\dialoguepanel\relax}}%
-  \kern\dimexpr\wd\dialoguepanel-1.7pt\relax}%
-  \endgroup}
-\newenvironment{teachingpassage}{%
-  \par\noindent\begin{minipage}[c]{.555\linewidth}%
-  \setlength{\parskip}{5pt}\setlength{\emergencystretch}{1em}\hyphenpenalty=10000\relax%
-}{\end{minipage}\hfill\analectsdialogue\par\vspace{4pt}}
-% Mentoring sidebar. The title and three prompts are in the main text.
-\newcommand{\mentoringbox}[1]{%
-  \begingroup
-  \setlength{\fboxsep}{0pt}%
-  \sbox{\dialoguepanel}{\colorbox{dialoguewash}{%
-    \hspace{11pt}\begin{minipage}[c]{\dimexpr.395\linewidth-21pt\relax}
-      \raggedright\fontsize{10}{12}\selectfont
-      \vspace{9pt}%
-      #1\par\vspace{9pt}%
-    \end{minipage}\hspace{10pt}}}%
-  \hbox{\rlap{\usebox{\dialoguepanel}}%
-  {\color{dialoguerule}\rule[-\dp\dialoguepanel]{1.7pt}{\dimexpr\ht\dialoguepanel+\dp\dialoguepanel\relax}}%
-  \kern\dimexpr\wd\dialoguepanel-1.7pt\relax}%
-  \endgroup}
-\newcommand{\phead}[1]{{\color{dialogueink}\fontsize{10.65}{13}\selectfont\bfseries #1\par}\vspace{5pt}}
-\newcommand{\mleftstart}{\par\noindent\begin{minipage}[c]{.565\linewidth}%
-  \setlength{\parskip}{5pt}\setlength{\emergencystretch}{1em}\hyphenpenalty=10000\relax}
-\newcommand{\mleftstop}{\end{minipage}\hfill}
+% The title, section headings, and mentoring prompts are editable in the body.
+\newcommand{\statementtitle}[3]{\begingroup\centering
+{\fontsize{18}{22}\selectfont\bfseries\color{inkblue}#1\par}\vspace{-1pt}%
+{\normalsize #2\enspace\textcolor{muted}{\textbar}\enspace #3\par}\endgroup\vspace{3pt}}
+\newcommand{\mentoringstart}{\noindent\begin{minipage}[c]{.578\linewidth}%
+\setlength{\parskip}{5.5pt}\setlength{\emergencystretch}{1em}\hyphenpenalty=3500\relax}
+\newcommand{\mentoringend}{\end{minipage}\hfill}
 \newcommand{\mentoringprompts}[4]{%
-\mentoringbox{%
-\phead{#1}
-\speaker{Observe}#2\par\vspace{5pt}%
-\speaker{Prove}#3\par\vspace{5pt}%
-\speaker{Extend}#4}}
+\begingroup
+\begin{minipage}[c]{.38\linewidth}%
+\noindent\textcolor[HTML]{A9BBC5}{\vrule width .7pt}\hspace{10pt}%
+\begin{minipage}[c]{\dimexpr\linewidth-12pt\relax}
+\raggedright\fontsize{10.15}{12.35}\selectfont
+{\color{inkblue}\bfseries #1\par}\vspace{5pt}
+#2\par\vspace{5pt}#3\par\vspace{5pt}#4\par
+\end{minipage}%
+\end{minipage}%
+\endgroup}
 % The four characters of the maxim (U+56E0, U+6750, U+65BD, U+6559) are vector outlines from
 % Noto Serif CJK SC. No CJK package, font or external graphic is needed.
 % Keep the original Unicode text available for copying from the PDF.
@@ -207,6 +170,33 @@
       ..controls (3671,335) and (3643,424)..(3623,519) ..controls (3633,542) and (3643,566)..(3652,590) --(3802,590)
       ..controls (3789,465) and (3762,354)..(3712,257) --cycle;
   \end{tikzpicture}}}
+% Opening dialogue and film sidebar. The speakers, wording and attributions are editable in the body.
+\newcommand{\filmexchange}[5]{%
+\begin{minipage}[c]{.38\linewidth}%
+\noindent\textcolor[HTML]{A9BBC5}{\vrule width .7pt}\hspace{10pt}%
+\begin{minipage}[c]{\dimexpr\linewidth-12pt\relax}
+\raggedright\fontsize{10.15}{12.35}\selectfont
+\textcolor{inkblue}{\bfseries #1}\enspace #2\par\vspace{4pt}
+\textcolor{inkblue}{\bfseries #3}\enspace #4\par\vspace{5pt}
+{\fontsize{9.4}{11.3}\selectfont\color{muted}\textemdash\thinspace #5\par}
+\end{minipage}%
+\end{minipage}\par}
+\newcommand{\analectsexchange}[9]{%
+\par\noindent\makebox[\linewidth][c]{%
+\begin{minipage}{.84\linewidth}
+\fontsize{10.2}{12.55}\selectfont
+\noindent\begin{tabular}{@{}l@{\hspace{1.2em}}l@{}}
+\textcolor{inkblue}{\bfseries #1}& #2\\[1.3pt]
+\textcolor{inkblue}{\bfseries #3}& #4\\[2.8pt]
+\textcolor{inkblue}{\bfseries #5}& #6\\[1.3pt]
+\textcolor{inkblue}{\bfseries #7}& #8
+\end{tabular}\par\vspace{2pt}
+{\raggedleft\fontsize{9.4}{11.3}\selectfont\color{muted}\textemdash\thinspace #9\par}
+\end{minipage}}\par}
+\newcommand{\chengyi}[1]{\href{https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=978\&la=0\&webMd=2}{#1}}
+% Native LyX lists for selected classroom and mentoring examples.
+\usepackage{enumitem}
+\setlist[itemize,1]{label=\textcolor{instructorblue}{\normalsize\textbullet},leftmargin=1.18em,labelsep=.54em,topsep=0pt,partopsep=0pt,parsep=0pt,itemsep=4.55pt,before={\fontsize{10.7}{13.6}\selectfont}}
 \end_preamble
 \use_default_options true
 \maintain_unincluded_children no
@@ -290,7 +280,6 @@
 \begin_body
 
 \begin_layout Standard
-
 \begin_inset ERT
 status collapsed
 
@@ -301,336 +290,238 @@ begingroup
 \backslash
 setlength{
 \backslash
-parskip}{4.25pt}
+parskip}{4.55pt}
 \backslash
-linespread{1.010}
+linespread{1.012}
 \backslash
 selectfont
-\end_layout
-
-\begin_layout Plain Layout
-
 \backslash
-begin{center}
-\end_layout
-
-\begin_layout Plain Layout
-{
-\backslash
-LARGE
-\backslash
-bfseries
-\backslash
-color{inkblue} Teaching and Mentoring Statement
-\backslash
-par}
-\end_layout
-
-\begin_layout Plain Layout
-
-\backslash
-vspace{2pt}
-\end_layout
-
-\begin_layout Plain Layout
-{
-\backslash
-normalsize Lin Jiu
-\backslash
-enspace 
-\backslash
-textbar
-\backslash
-enspace Duke Kunshan University
-\backslash
-enspace 
-\backslash
-textbar
-\backslash
-enspace January 2027
-\backslash
-par}
-\end_layout
-
-\begin_layout Plain Layout
-
-\backslash
-vspace{7pt}
-\end_layout
-
-\begin_layout Plain Layout
-
-\backslash
-begin{minipage}{0.86
-\backslash
-linewidth}
-\backslash
-small
-\end_layout
-
-\begin_layout Plain Layout
-
-\backslash
-begin{tabular*}{
-\backslash
-linewidth}{@{}l@{
-\backslash
-hspace{1em}}l@{
-\backslash
-extracolsep{
-\backslash
-fill}}r@{}}
-\end_layout
-
-\begin_layout Plain Layout
-
-\backslash
-textbf{Neo} & ``But if you already know, how can I make a choice?'' &
-\backslash
-
-\backslash
-
-\end_layout
-
-\begin_layout Plain Layout
-
-\backslash
-textbf{The Oracle} & ``
-\backslash
-ldots
-\backslash
- You're here to try to understand why you made it.'' &
-\backslash
-
-\backslash
-
-\end_layout
-
-\begin_layout Plain Layout
-
-\backslash
-end{tabular*}
-\end_layout
-
-\begin_layout Plain Layout
-
-\backslash
-vspace{1pt}
-\end_layout
-
-\begin_layout Plain Layout
-
-\backslash
-raggedleft
-\backslash
-textcolor{muted}{---
-\backslash
-emph{The Matrix Reloaded} (2003)}
-\backslash
-par
-\end_layout
-
-\begin_layout Plain Layout
-
-\backslash
-end{minipage}
-\end_layout
-
-\begin_layout Plain Layout
-
-\backslash
-end{center}
+statementtitle{
 \end_layout
 
 \end_inset
 
+Teaching and Mentoring Statement
+\begin_inset ERT
+status collapsed
 
+\begin_layout Plain Layout
+}{
+\end_layout
+
+\end_inset
+
+Lin Jiu
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}{
+\end_layout
+
+\end_inset
+
+Duke Kunshan University
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
 \end_layout
 
 \begin_layout Standard
-
 \begin_inset ERT
 status collapsed
 
 \begin_layout Plain Layout
 
 \backslash
-sectionhead{If AI already knows the answer, why do we still need to learn mathematics?}
+analectsexchange{
+\end_layout
+
+\end_inset
+
+Zilu
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}{
 \end_layout
 
 \end_inset
 
 
+\begin_inset Quotes eld
+\end_inset
+
+Should I put what I learn into practice at once?
+\begin_inset Quotes erd
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}{
+\end_layout
+
+\end_inset
+
+Confucius
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}{
+\end_layout
+
+\end_inset
+
+
+\begin_inset Quotes eld
+\end_inset
+
+Consult your father and elder brothers first.
+\begin_inset Quotes erd
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}{
+\end_layout
+
+\end_inset
+
+Ran You
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}{
+\end_layout
+
+\end_inset
+
+
+\begin_inset Quotes eld
+\end_inset
+
+Should I put what I learn into practice at once?
+\begin_inset Quotes erd
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}{
+\end_layout
+
+\end_inset
+
+Confucius
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}{
+\end_layout
+
+\end_inset
+
+
+\begin_inset Quotes eld
+\end_inset
+
+Yes, act at once.
+\begin_inset Quotes erd
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}{
+\end_layout
+
+\end_inset
+
+Adapted from the 
+\emph on
+Analects
+\emph default
+, 11.22
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
 \end_layout
 
 \begin_layout Standard
-The Oracle already knows what Neo will choose. Neo still has to understand why. Even if AI gave my students a correct answer every time, they would still need to exercise their own mathematical judgment. I teach mathematics so that they can explain why a method works, recognize what it assumes, and decide for themselves when a different approach is needed.
-\end_layout
-
-\begin_layout Standard
-
-\series bold
-Choosing a method.
-\series default
- In 
 \begin_inset ERT
 status collapsed
 
 \begin_layout Plain Layout
 
 \backslash
-href{https://jiulin90.github.io/Interactive/integration-method.html
-\backslash
-#compare}{
-\backslash
-textcolor{instructorblue}{
-\backslash
-textit{
+sectionhead{
 \end_layout
 
 \end_inset
 
-Choose the Integration Method
+Adapting instruction to the learner
 \begin_inset ERT
 status collapsed
 
 \begin_layout Plain Layout
-}}}
+}
 \end_layout
 
 \end_inset
+\end_layout
 
-, a lab I designed for Introductory Calculus
+\begin_layout Standard
+Confucius explains to Gongxi Hua that Zilu rushes ahead while Ran
 \begin_inset space ~
 \end_inset
 
-II (MATH
-\begin_inset space ~
-\end_inset
-
-101B), students decide how to begin each of fifteen integrals without evaluating a single one. The first two are 
-\begin_inset Formula $\int xe^x\,dx$
-\end_inset
-
- and 
-\begin_inset Formula $\int xe^{x^2}\,dx$
-\end_inset
-
-. For the first, integration by parts is a natural choice. In the second, differentiating the exponent gives 
-\begin_inset Formula $2x$
-\end_inset
-
-, so the factor 
-\begin_inset Formula $x$
-\end_inset
-
- outside the exponential makes substitution attractive. Students write down only the method and the first step. I want to hear why changing one exponent changes their choice.
-\end_layout
-
-\begin_layout Standard
-
-\series bold
-Checking an answer.
-\series default
- In the 
+You holds back. The Song scholar 
 \begin_inset ERT
 status collapsed
 
 \begin_layout Plain Layout
 
 \backslash
-href{https://jiulin90.github.io/Interactive/differentiation-game.html}{
-\backslash
-textcolor{instructorblue}{
-\backslash
-textit{
+chengyi{
 \end_layout
 
 \end_inset
 
-Differentiation Game
+Cheng Yi
 \begin_inset ERT
 status collapsed
 
 \begin_layout Plain Layout
-}}}
+}
 \end_layout
 
 \end_inset
 
- for Introductory Calculus
-\begin_inset space ~
-\end_inset
-
-I (MATH
-\begin_inset space ~
-\end_inset
-
-101A), one student designs a problem, another solves it, and a third checks the solution. Suppose someone proposes 
-\begin_inset Formula $2x\sin x$
-\end_inset
-
- as the derivative of 
-\begin_inset Formula $(x^2+3)\sin x$
-\end_inset
-
-. Near zero the original function behaves like 
-\begin_inset Formula $3x$
-\end_inset
-
-, so its slope at zero is 
-\begin_inset Formula $3$
-\end_inset
-
-. The proposed derivative gives 
-\begin_inset Formula $0$
-\end_inset
-
-. I want students to be able to challenge an answer this way whether it comes from a classmate, an AI tool, or me.
-\end_layout
-
-\begin_layout Standard
-
-\begin_inset ERT
-status collapsed
-
-\begin_layout Plain Layout
-
-\backslash
-sectionhead{A commitment to responsive teaching}
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-
-\begin_inset ERT
-status collapsed
-
-\begin_layout Plain Layout
-
-\backslash
-begin{teachingpassage}
-\end_layout
-
-\end_inset
-
-If I ask students to justify their choice of method, I owe them the same care in choosing how I teach.
-\end_layout
-
-\begin_layout Standard
-Why two answers to the same question? Confucius explains to Gongxi Hua that Zilu rushes ahead while Ran
-\begin_inset space ~
-\end_inset
-
-You holds back.
-\end_layout
-
-\begin_layout Standard
-I translate 
+'s account of this approach gave rise to the expression 
 \begin_inset ERT
 status collapsed
 
@@ -642,7 +533,7 @@ teachphrase{}
 
 \end_inset
 
- as 
+, 
 \begin_inset Quotes eld
 \end_inset
 
@@ -650,55 +541,361 @@ tailoring instruction to the individual learner.
 \begin_inset Quotes erd
 \end_inset
 
- What if the same student asks me the same question a week later? A hint that once helped them take the next step may now take that step away.
+ For me, this means being willing to adjust my teaching to each student, the pace of a course, and the demands of each topic. I want students to judge an argument for themselves. If generative AI could solve every problem I assign, what should I teach, and how?
+\end_layout
+
+\begin_layout Standard
+I have taught calculus in several formats (Appendix
+\begin_inset space ~
+\end_inset
+
+A). At Tulane, Long Calculus covered Calculus
+\begin_inset space ~
+\end_inset
+
+I over two semesters, while Consolidated Calculus built on prior study. At Duke Kunshan University (DKU), I have taught Calculus in seven weeks. Our Introductory Calculus sequence devotes seven weeks each to differentiation and integration.
+\end_layout
+
+\begin_layout Standard
+I use exit tickets to decide when to slow down. In Multivariable Calculus, several of the 38 tickets I read asked why position and velocity were perpendicular. My circle was centered at the origin, so the position vector was a radius. I had made a special case look general. Their questions led to a new exercise. Shift the circle one unit to the right. Where are the vectors still perpendicular?
+\end_layout
+
+\begin_layout Standard
+When a student struggles with a difference quotient, I ask for the last line they can justify. That line helps me decide whether to revisit factoring, discuss the limit, or wait.
+\end_layout
+
+\begin_layout Standard
 \begin_inset ERT
 status collapsed
 
 \begin_layout Plain Layout
 
 \backslash
-end{teachingpassage}
+sectionhead{
+\end_layout
+
+\end_inset
+
+Course design in the age of AI
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mentoringstart{}
+\end_layout
+
+\end_inset
+
+The Oracle asks Neo to understand his choice. When AI supplies both an answer and an explanation, how can I help students understand the reasoning?
+\end_layout
+
+\begin_layout Standard
+I ask them to justify a step, change one assumption, and see if the same reasoning still works.
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mentoringend
+\backslash
+filmexchange{
+\end_layout
+
+\end_inset
+
+Neo
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}{
 \end_layout
 
 \end_inset
 
 
+\begin_inset Quotes eld
+\end_inset
+
+But if you already know, how can I make a choice?
+\begin_inset Quotes erd
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}{
 \end_layout
 
-\begin_layout Standard
+\end_inset
+
+The Oracle
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}{
+\end_layout
+
+\end_inset
+
+
+\begin_inset Quotes eld
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ldots
+\backslash
+ 
+\end_layout
+
+\end_inset
+
+You're here to try to understand why you made it.
+\begin_inset Quotes erd
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}{
+\end_layout
+
+\end_inset
+
 
 \emph on
-I must be willing to revise my understanding of a student as readily as I revise a lesson.
+The Matrix Reloaded
 \emph default
+ (2003)
+\begin_inset ERT
+status collapsed
 
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
 \end_layout
 
 \begin_layout Standard
+Students use AI in their reports. I used it to help adapt two calculus labs for the web.
+\begin_inset Foot
+status collapsed
 
-\series bold
-Where to spend the next ten minutes.
-\series default
- At Tulane, Long Calculus spread Calculus I over two semesters, while Consolidated Calculus built on prior experience. In seven-week courses such as Calculus (MATH
+\begin_layout Plain Layout
+At jiulin90.github.io, see 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+href{https://jiulin90.github.io/interactive.html}{
+\backslash
+textcolor{instructorblue}{
+\end_layout
+
+\end_inset
+
+Interactive Math
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}}
+\end_layout
+
+\end_inset
+
+ for the Differentiation Game and 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+href{https://jiulin90.github.io/teaching.html}{
+\backslash
+textcolor{instructorblue}{
+\end_layout
+
+\end_inset
+
+Teaching
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}}
+\end_layout
+
+\end_inset
+
+ for course details.
+\end_layout
+
+\end_inset
+\end_layout
+
+\begin_layout Itemize
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+textcolor{inkblue}{
+\backslash
+textbf{
+\end_layout
+
+\end_inset
+
+AI Study Reports.
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}}
+\end_layout
+
+\end_inset
+
+ Students pose a question, probe one step in the AI's reply, and write their own conclusion. In my sample report for Complex Analysis, the student has already integrated 
+\begin_inset Formula $1/z$
+\end_inset
+
+ around two circles. Why does the interior matter if we integrate only along the curve? The student recognizes that an upper bound alone cannot settle the question and asks why the contributions do not cancel. In an independent check, the student shows that for 
+\begin_inset Formula $1/z^2$
+\end_inset
+
+ on the unit circle, they cancel in pairs.
+\end_layout
+
+\begin_layout Itemize
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+textcolor{inkblue}{
+\backslash
+textbf{
+\end_layout
+
+\end_inset
+
+Differentiation Game.
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}}
+\end_layout
+
+\end_inset
+
+ In Introductory Calculus
 \begin_inset space ~
 \end_inset
 
-105) at Duke Kunshan University (DKU), I need to find out quickly where a student is stuck. A student who understands secant slopes may struggle to simplify a difference quotient. I ask to see the last line the student can justify before deciding whether to revisit factoring, discuss the limit, or wait.
+I, one student sets a problem, another solves it, and a third checks the answer. Could 
+\begin_inset Formula $2x\sin x$
+\end_inset
+
+ be the derivative of 
+\begin_inset Formula $(x^2+3)\sin x$
+\end_inset
+
+? Near zero the function behaves like 
+\begin_inset Formula $3x$
+\end_inset
+
+. Its slope at zero is 
+\begin_inset Formula $3$
+\end_inset
+
+, but the proposed derivative gives 
+\begin_inset Formula $0$
+\end_inset
+
+.
 \end_layout
 
-\begin_layout Standard
+\begin_layout Itemize
+\begin_inset ERT
+status collapsed
 
-\series bold
-When to change the next lesson.
-\series default
- Reading 38 exit tickets in Multivariable Calculus (MATH
+\begin_layout Plain Layout
+
+\backslash
+textcolor{inkblue}{
+\backslash
+textbf{
+\end_layout
+
+\end_inset
+
+Choose the Integration Method.
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}}
+\end_layout
+
+\end_inset
+
+ In Introductory Calculus
 \begin_inset space ~
 \end_inset
 
-201), I found that several students wondered why a position vector could be perpendicular to its derivative. Their questions suggested a new exercise. Move a circle centered at the origin one unit to the right. The velocity vectors stay the same. Where are position and velocity still perpendicular? Their questions made me reconsider why I had placed the origin at the center in the first place.
+II, I ask students to choose methods for fifteen integrals without evaluating them. Compare 
+\begin_inset Formula $\int xe^x\,dx$
+\end_inset
+
+ and 
+\begin_inset Formula $\int xe^{x^2}\,dx$
+\end_inset
+
+. Why does changing the exponent from 
+\begin_inset Formula $x$
+\end_inset
+
+ to 
+\begin_inset Formula $x^2$
+\end_inset
+
+ lead us from integration by parts to substitution?
 \end_layout
 
 \begin_layout Standard
-
 \begin_inset ERT
 status collapsed
 
@@ -711,282 +908,223 @@ endgroup
 \end_layout
 
 \end_inset
-
-
 \end_layout
 
 \begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begingroup
+\backslash
+setlength{
+\backslash
+parskip}{6pt}
+\backslash
+setlist*[itemize,1]{itemsep=6.5pt,topsep=1pt}
+\backslash
+linespread{1.055}
+\backslash
+selectfont
+\end_layout
+
+\end_inset
 
 \begin_inset Newpage newpage
 \end_inset
-
 \end_layout
 
 \begin_layout Standard
-
 \begin_inset ERT
 status collapsed
 
 \begin_layout Plain Layout
 
 \backslash
-sectionhead{Teaching achievements and recognition}
+sectionhead{
 \end_layout
 
 \end_inset
 
+Student feedback and teaching development
+\begin_inset ERT
+status collapsed
 
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
 \end_layout
 
 \begin_layout Standard
-
-\begin_inset ERT
-status collapsed
-
-\begin_layout Plain Layout
-
-\backslash
-begin{awardlist}
-\end_layout
-
-\end_inset
-
-
+In 2015, a Tulane student wanted more chances to give feedback during class. Four years later, a Dalhousie student explained that having lecture notes made it easier to follow the mathematics on the board. I think of both comments when I prepare a handout. What do students need on the page to follow the argument? Where should I pause and let them work out the next step?
 \end_layout
 
 \begin_layout Standard
-
-\begin_inset ERT
-status collapsed
-
-\begin_layout Plain Layout
-
-\backslash
-item{}
-\end_layout
-
-\end_inset
-
-
-\series bold
-2026 
-\begin_inset ERT
-status collapsed
-
-\begin_layout Plain Layout
-
-\backslash
-enspace
-\end_layout
-
-\end_inset
-
- Third prize, Teaching in the Era of AI.
-\series default
- I received a research grant of RMB
+At DKU, I leave space in my handouts for students to work through examples. Their exit tickets tell me which steps to revisit. In 2026, a student in Introductory Calculus
 \begin_inset space ~
 \end_inset
 
-3,000 at DKU's Division of Natural and Applied Sciences faculty retreat, where I presented the differentiation game and my use of exit tickets.
+I described using the tickets to plan an independent review. I had designed the tickets to help me decide what to teach next. I now ask whether writing one helps a student decide what to study next.
 \end_layout
 
 \begin_layout Standard
-
-\begin_inset ERT
-status collapsed
-
-\begin_layout Plain Layout
-
-\backslash
-item{}
-\end_layout
-
+In the Differentiation Game, a student can challenge a classmate's solution. An exit ticket gives the same student a chance to ask a question privately. Both are ways to participate. In my DKU evaluations, encouragement to participate rose from 3.88 in 2020 to 4.56 in 2026, the largest gain among the five instructor items (Appendix
+\begin_inset space ~
 \end_inset
 
-
-\series bold
-2023
-\begin_inset ERT
-status collapsed
-
-\begin_layout Plain Layout
-
-\backslash
-textendash{}
-\end_layout
-
-\end_inset
-
-2024 
-\begin_inset ERT
-status collapsed
-
-\begin_layout Plain Layout
-
-\backslash
-enspace
-\end_layout
-
-\end_inset
-
- Faculty Learning Community Grant.
-\series default
- I joined colleagues from across DKU to compare teaching practices through the Center for Teaching and Learning.
+B).
 \end_layout
 
 \begin_layout Standard
-
+At DKU's 2026 division retreat on 
+\emph on
+Teaching in the Era of AI
+\emph default
+, my presentation on the game and exit tickets received third prize (
 \begin_inset ERT
 status collapsed
 
 \begin_layout Plain Layout
 
 \backslash
-item{}
+hyperlink{recognition}{Appendix~A}
 \end_layout
 
 \end_inset
 
+).
+\end_layout
 
-\series bold
-2022 
+\begin_layout Standard
 \begin_inset ERT
 status collapsed
 
 \begin_layout Plain Layout
 
 \backslash
-enspace
+sectionhead{
 \end_layout
 
 \end_inset
 
- Gradescope Research Project Grant (US$2,000).
-\series default
- I studied the use of Gradescope in mathematics courses with support from DKU's Center for Teaching and Learning.
-\end_layout
-
-\begin_layout Standard
-
+Undergraduate research and mentoring
 \begin_inset ERT
 status collapsed
 
 \begin_layout Plain Layout
-
-\backslash
-item{}
+}
 \end_layout
 
 \end_inset
-
-
-\series bold
-2013 
-\begin_inset ERT
-status collapsed
-
-\begin_layout Plain Layout
-
-\backslash
-enspace
-\end_layout
-
-\end_inset
-
- Excellent Graduate Student Teacher.
-\series default
- Department of Mathematics, Tulane University.
 \end_layout
 
 \begin_layout Standard
-
-\begin_inset ERT
-status collapsed
-
-\begin_layout Plain Layout
-
-\backslash
-end{awardlist}
-\end_layout
-
-\end_inset
-
-
+In class, I ask students to choose a method. In research, I want them to choose the question.
 \end_layout
 
 \begin_layout Standard
-
-\series bold
-Course design.
-\series default
- I designed Advanced Introduction to Probability with Financial Mathematics in mind. In Linear Algebra, I am developing a sequence that begins with matrices. I want students to recognize a familiar dot product in each entry when they first multiply two matrices.
-\end_layout
-
-\begin_layout Standard
-
-\series bold
-Teaching with technology.
-\series default
- In my AI Study Reports, students pursue a mathematical question through a conversation with an AI tool and write their own conclusion. In one sample report, a graph suggests a limit. The follow-up question asks how we can rule out a spike between plotted points. A bound on the function settles what the graph alone cannot show. I have also led DKU workshops on using MaxHub for hybrid teaching and WeBWorK for mathematics homework.
-\end_layout
-
-\begin_layout Standard
-
-\begin_inset ERT
-status collapsed
-
-\begin_layout Plain Layout
-
-\backslash
-sectionhead{Undergraduate research and mentoring}
-\end_layout
-
-\end_inset
-
-
-\end_layout
-
-\begin_layout Standard
-I began my first paper in my second semester at Beijing Institute of Technology, in spring 2005. That work with Huafei Sun appeared in 2007 as 
+I began work on my first paper in the spring of 2005, my second semester at Beijing Institute of Technology. That collaboration with Huafei Sun led to 
 \emph on
 On minimal homothetical hypersurfaces
 \emph default
- (CV
+, published in 2007 (CV
 \begin_inset space ~
 \end_inset
 
-2). I want my students to have an early chance to work on a question whose answer I would like to know myself.
-\end_layout
+2). Through summer research and capstone projects at DKU, I want students to have the same early opportunity to work on a question whose answer I would like to know myself.
+\begin_inset Foot
+status collapsed
 
-\begin_layout Standard
-
+\begin_layout Plain Layout
+At DKU, 
 \begin_inset ERT
 status collapsed
 
 \begin_layout Plain Layout
 
 \backslash
-mleftstart
+href{https://academic-services.dukekunshan.edu.cn/student-summer-research-program/summer-ug-research-program/}{
+\backslash
+mbox{
+\backslash
+textcolor{instructorblue}{
+\end_layout
+
+\end_inset
+
+Summer Research Scholars (SRS)
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}}}
+\end_layout
+
+\end_inset
+
+ pairs students with faculty mentors. In 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+href{https://signature-work.dukekunshan.edu.cn/signature-work-overview/}{
+\backslash
+mbox{
+\backslash
+textcolor{instructorblue}{
+\end_layout
+
+\end_inset
+
+Signature Work (SW)
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}}}
+\end_layout
+
+\end_inset
+
+, students pursue a question of their own through a capstone project.
 \end_layout
 
 \end_inset
 
 
-\series bold
-Summer Research Scholars.
-\series default
- I mentored students at DKU in 2022, 2023, and 2026. In our 2026 project on Hankel determinants, students could begin by computing small examples in SageMath or Mathematica.
 \end_layout
 
 \begin_layout Standard
-In a research meeting, I sometimes know how I would take the next step in a proof. The harder judgment is whether to say so. I give students time to develop an argument of their own.
 \begin_inset ERT
 status collapsed
 
 \begin_layout Plain Layout
 
 \backslash
-mleftstop
+mentoringstart{}
+\end_layout
+
+\end_inset
+
+I mentored DKU Summer Research Scholars in 2022, 2023, and 2026. In 2024, Karl Dilcher and I mentored two Dalhousie undergraduates on cyclotomic polynomials. In our 2026 DKU project, students could begin by computing small Hankel determinants in SageMath or Mathematica.
+\end_layout
+
+\begin_layout Standard
+I sometimes see the next step in a proof. The harder judgment is whether to say so. A hint that helps a student take that step one week may take it away the next.
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mentoringend
 \backslash
 mentoringprompts{
 \end_layout
@@ -1029,25 +1167,40 @@ status collapsed
 
 \begin_layout Plain Layout
 }
+\end_layout
+
+\end_inset
+\end_layout
+
+\begin_layout Itemize
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
 \backslash
-par
+textcolor{inkblue}{
+\backslash
+textbf{
 \end_layout
 
 \end_inset
 
+Undergraduate coauthors.
+\begin_inset ERT
+status collapsed
 
+\begin_layout Plain Layout
+}}
 \end_layout
 
-\begin_layout Standard
+\end_inset
 
-\series bold
-Research with undergraduate coauthors.
-\series default
- Five published papers grew out of collaborations with undergraduates (CV
+ I have published five papers with undergraduates, four with DKU students (CV
 \begin_inset space ~
 \end_inset
 
-7, 29, 35, 38, 39), four of them with DKU students. The 2026 summer project led to two submitted manuscripts. Yihang Yin and I studied Hankel determinants and Jacobi continued fractions (CV
+7, 29, 35, 38, 39). Our 2026 summer project led to two submitted manuscripts. Yihang Yin and I studied Hankel determinants and Jacobi continued fractions (CV
 \begin_inset space ~
 \end_inset
 
@@ -1058,46 +1211,66 @@ Research with undergraduate coauthors.
 42).
 \end_layout
 
-\begin_layout Standard
+\begin_layout Itemize
+\begin_inset ERT
+status collapsed
 
-\series bold
+\begin_layout Plain Layout
+
+\backslash
+textcolor{inkblue}{
+\backslash
+textbf{
+\end_layout
+
+\end_inset
+
 Advising and Signature Work.
-\series default
- I have served as primary academic advisor to 29 DKU undergraduates and mentored 10 students across 11 enrollments in Signature Work, DKU's undergraduate capstone. Two projects produced Mathematica packages for the method of brackets and for weakly increasing trees.
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}}
+\end_layout
+
+\end_inset
+
+ I have served as primary academic advisor to 29 DKU undergraduates and mentored 10 students across 11 enrollments in Signature Work, our undergraduate capstone. Two projects produced Mathematica packages, one for the method of brackets and one for weakly increasing trees.
 \end_layout
 
 \begin_layout Standard
-Students present work in progress at the Discrete Math Seminar I organize. In 2024, Karl Dilcher and I also co-mentored two undergraduates at Dalhousie on cyclotomic polynomials.
+Students present work in progress at the Discrete Math Seminar I organize. When a student asks a question I had not thought to ask, I know it is time to follow their lead.
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+par
+\backslash
+endgroup
 \end_layout
 
-\begin_layout Standard
+\end_inset
 
-\emph on
-When a student asks a question I had not thought to ask, I know it is time to follow their lead.
-\emph default
 
 \end_layout
 
 \begin_layout Section
 \start_of_appendix
-Teaching Experience
+Teaching Experience and Recognition
 \end_layout
 
 \begin_layout Standard
-My teaching record spans 
+My 
 \series bold
 29 regular course sections
 \series default
- at three universities. This spring I teach Introductory Calculus II (MATH
+ span three universities. At DKU, I led workshops on MaxHub and WeBWorK. This spring I teach Introductory Calculus
 \begin_inset space ~
 \end_inset
 
-101B) and Complex Analysis (MATH
-\begin_inset space ~
-\end_inset
-
-307) at DKU.
-\end_layout
+II and Complex Analysis.\n\end_layout
 
 \begin_layout Standard
 
@@ -1145,7 +1318,7 @@ tabcolsep}{4pt}
 \backslash
 renewcommand{
 \backslash
-arraystretch}{1.17}
+arraystretch}{1.085}
 \end_layout
 
 \begin_layout Plain Layout
@@ -1389,7 +1562,7 @@ tabcolsep}{4pt}
 \backslash
 renewcommand{
 \backslash
-arraystretch}{1.21}
+arraystretch}{1.10}
 \end_layout
 
 \begin_layout Plain Layout
@@ -1531,6 +1704,270 @@ endgroup
 \end_inset
 
 
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+hypertarget{recognition}{}
+\backslash
+sectionhead{
+\end_layout
+
+\end_inset
+
+Selected teaching awards and grants
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begingroup
+\backslash
+small
+\backslash
+setlength{
+\backslash
+tabcolsep}{4pt}
+\backslash
+renewcommand{
+\backslash
+arraystretch}{1.14}
+\backslash
+begin{tabularx}{
+\backslash
+linewidth}{@{}ll>{
+\backslash
+raggedright
+\backslash
+arraybackslash}X@{}}
+\backslash
+toprule
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+textbf{Year} & 
+\backslash
+textbf{Institution} & 
+\backslash
+textbf{Award or grant}
+\backslash
+
+\backslash
+ 
+\backslash
+midrule 
+\end_layout
+
+\end_inset
+
+2026
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+ & 
+\end_layout
+
+\end_inset
+
+DKU
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+ & 
+\end_layout
+
+\end_inset
+
+Third prize, 
+\emph on
+Teaching in the Era of AI
+\emph default
+ retreat (RMB
+\begin_inset space ~
+\end_inset
+
+3,000 in research funds)
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+
+\backslash
+
+\end_layout
+
+\end_inset
+
+2023
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+textendash{}
+\end_layout
+
+\end_inset
+
+2024
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+ & 
+\end_layout
+
+\end_inset
+
+DKU
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+ & 
+\end_layout
+
+\end_inset
+
+Faculty Learning Community Grant to compare teaching across disciplines
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+
+\backslash
+
+\end_layout
+
+\end_inset
+
+2022
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+ & 
+\end_layout
+
+\end_inset
+
+DKU
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+ & 
+\end_layout
+
+\end_inset
+
+Center for Teaching and Learning grant to study Gradescope (US
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+textdollar{}
+\end_layout
+
+\end_inset
+
+2,000)
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+
+\backslash
+
+\end_layout
+
+\end_inset
+
+2013
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+ & 
+\end_layout
+
+\end_inset
+
+Tulane
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+ & 
+\end_layout
+
+\end_inset
+
+Excellent Graduate Student Teacher
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+
+\backslash
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bottomrule
+\backslash
+end{tabularx}
+\backslash
+endgroup
+\end_layout
+
+\end_inset
 \end_layout
 
 \begin_layout Section
