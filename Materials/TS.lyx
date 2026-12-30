@@ -541,19 +541,19 @@ tailoring instruction to the individual learner.
 \begin_inset Quotes erd
 \end_inset
 
- For me, this means being willing to adjust my teaching to each student, the pace of a course, and the demands of each topic. I want students to judge an argument for themselves. If generative AI could solve every problem I assign, what should I teach, and how?
+ For me, this means being willing to adjust how I teach to suit the student, the topic, and the pace of the course. My aim is to help students develop independent mathematical judgment. When generative AI can supply answers and explanations, what should I teach, and how?
 \end_layout
 
 \begin_layout Standard
-I have taught calculus in several formats (Appendix
+At Tulane, I taught Long Calculus, which spread Calculus
 \begin_inset space ~
 \end_inset
 
-A). At Tulane, Long Calculus covered Calculus
+I over two semesters, and Consolidated Calculus (Appendix
 \begin_inset space ~
 \end_inset
 
-I over two semesters, while Consolidated Calculus built on prior study. At Duke Kunshan University (DKU), I have taught Calculus in seven weeks. Our Introductory Calculus sequence devotes seven weeks each to differentiation and integration.
+A). At Duke Kunshan University (DKU), Introductory Calculus devotes seven weeks each to differentiation and integration. To sustain practice at that pace, I build review into new work. In the first integration lab, students use the chain rule to check an antiderivative.
 \end_layout
 
 \begin_layout Standard
@@ -708,7 +708,55 @@ Students use AI in their reports. I used it to help adapt two calculus labs for 
 status collapsed
 
 \begin_layout Plain Layout
-At jiulin90.github.io, see 
+Try the 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+href{https://jiulin90.github.io/Interactive/differentiation-game.html}{
+\backslash
+textcolor{instructorblue}{
+\end_layout
+
+\end_inset
+
+Differentiation Game
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}}
+\end_layout
+
+\end_inset
+
+ and 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+href{https://jiulin90.github.io/Interactive/integration-method.html}{
+\backslash
+textcolor{instructorblue}{
+\end_layout
+
+\end_inset
+
+Choose the Integration Method
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}}
+\end_layout
+
+\end_inset
+
+ on 
 \begin_inset ERT
 status collapsed
 
@@ -732,7 +780,7 @@ status collapsed
 
 \end_inset
 
- for the Differentiation Game and 
+. See my 
 \begin_inset ERT
 status collapsed
 
@@ -746,7 +794,7 @@ textcolor{instructorblue}{
 
 \end_inset
 
-Teaching
+course list
 \begin_inset ERT
 status collapsed
 
@@ -756,7 +804,7 @@ status collapsed
 
 \end_inset
 
- for course details.
+.
 \end_layout
 
 \end_inset
@@ -978,26 +1026,6 @@ In the Differentiation Game, a student can challenge a classmate's solution. An 
 \end_inset
 
 B).
-\end_layout
-
-\begin_layout Standard
-At DKU's 2026 division retreat on 
-\emph on
-Teaching in the Era of AI
-\emph default
-, my presentation on the game and exit tickets received third prize (
-\begin_inset ERT
-status collapsed
-
-\begin_layout Plain Layout
-
-\backslash
-hyperlink{recognition}{Appendix~A}
-\end_layout
-
-\end_inset
-
-).
 \end_layout
 
 \begin_layout Standard
@@ -1270,7 +1298,8 @@ My
 \begin_inset space ~
 \end_inset
 
-II and Complex Analysis.\n\end_layout
+II and Complex Analysis.
+\end_layout
 
 \begin_layout Standard
 
