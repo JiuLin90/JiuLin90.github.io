@@ -393,7 +393,8 @@ Tel
 \uwave off
 \noun off
 \color none
-Jiangsu 215316, China
+Jiangsu 215316,
+ China
 \end_layout
 
 \end_inset
@@ -587,8 +588,6 @@ Zu Chongzhi Center,
 Assistant Professor of the Practice
 \size footnotesize
  (secondary)
-\size default
-
 \end_layout
 
 \end_inset
@@ -597,7 +596,8 @@ Assistant Professor of the Practice
 \begin_inset Text
 
 \begin_layout Plain Layout
-Interdisciplinary Studies at DKU Unit, Duke University
+Interdisciplinary Studies at DKU Unit,
+ Duke University
 \end_layout
 
 \end_inset
@@ -626,7 +626,8 @@ Interdisciplinary Studies at DKU Unit, Duke University
 \begin_inset Text
 
 \begin_layout Plain Layout
-Adjunct, Faculty of Graduate Studies
+Adjunct,
+ Faculty of Graduate Studies
 \end_layout
 
 \end_inset
@@ -635,7 +636,10 @@ Adjunct, Faculty of Graduate Studies
 \begin_inset Text
 
 \begin_layout Plain Layout
-Dept. of Math. & Stats., Dalhousie University
+Dept.
+ of Math.
+ & Stats.,
+ Dalhousie University
 \end_layout
 
 \end_inset
@@ -667,8 +671,6 @@ Dept. of Math. & Stats., Dalhousie University
 Assistant Professor of the Practice
 \size footnotesize
  (secondary)
-\size default
-
 \end_layout
 
 \end_inset
@@ -677,7 +679,8 @@ Assistant Professor of the Practice
 \begin_inset Text
 
 \begin_layout Plain Layout
-DKU Studies Unit, Duke University
+DKU Studies Unit,
+ Duke University
 \end_layout
 
 \end_inset
@@ -709,8 +712,6 @@ DKU Studies Unit, Duke University
 Assistant Professor of the Practice
 \size footnotesize
  (secondary)
-\size default
-
 \end_layout
 
 \end_inset
@@ -719,7 +720,8 @@ Assistant Professor of the Practice
 \begin_inset Text
 
 \begin_layout Plain Layout
-Trinity College of Arts & Sciences, Duke University
+Trinity College of Arts & Sciences,
+ Duke University
 \end_layout
 
 \end_inset
@@ -878,7 +880,8 @@ Research Scientist
 \begin_inset Text
 
 \begin_layout Plain Layout
-RICAM, Austrian Academy of Sciences
+RICAM,
+ Austrian Academy of Sciences
 \end_layout
 
 \end_inset
@@ -956,8 +959,11 @@ Symbolic Computation,
  Information Geometry
 \begin_inset space \hfill{}
 \end_inset
+
+
 \begin_inset space \space{}
 \end_inset
+
 
 \begin_inset Note Comment
 status collapsed
@@ -1145,7 +1151,9 @@ Moll
 
 \begin_layout Plain Layout
 RISC,
- Johannes Kepler University Linz, Ph.D. Exchange Student
+ Johannes Kepler University Linz,
+ Ph.D.
+ Exchange Student
 \end_layout
 
 \end_inset
@@ -1189,7 +1197,8 @@ Carsten Schneider
 
 \begin_layout Plain Layout
 Beijing Institute of Technology,
- M.S. in Mathematics
+ M.S.
+ in Mathematics
 \end_layout
 
 \end_inset
@@ -1233,7 +1242,8 @@ Huafei Sun
 
 \begin_layout Plain Layout
 Beijing Institute of Technology,
- B.S. in Mathematics
+ B.S.
+ in Mathematics
 \end_layout
 
 \end_inset
@@ -1508,7 +1518,8 @@ Faculty Learning Community
 \begin_inset space \hfill{}
 \end_inset
 
-Center for Teaching and Learning, DKU
+Center for Teaching and Learning,
+ DKU
 \end_layout
 
 \end_inset
@@ -1880,7 +1891,8 @@ PI
 \begin_inset Text
 
 \begin_layout Plain Layout
-Using Gradescope in Mathematics Courses, facilitated by the DKU Center for Teaching and Learning
+Using Gradescope in Mathematics Courses,
+ facilitated by the DKU Center for Teaching and Learning
 \end_layout
 
 \end_inset
@@ -2102,7 +2114,8 @@ Killam Research Fund
 \begin_inset space \hfill{}
 \end_inset
 
-Killam Trusts, Dalhousie University
+Killam Trusts,
+ Dalhousie University
 \end_layout
 
 \end_inset
@@ -3151,7 +3164,8 @@ J.
 \series bold
 57
 \series default
- (2024), Article
+ (2024),
+ Article
 \begin_inset space ~
 \end_inset
 
@@ -4427,8 +4441,8 @@ L.
  and V.
  H.
  Moll,
- The method of brackets in experimental mathematics, in
- 
+ The method of brackets in experimental mathematics,
+ in 
 \family default
 \series default
 \shape default
@@ -4455,7 +4469,14 @@ Frontiers in Orthogonal Polynomials and q-Series
 \noun off
 \color none
 ,
- M. Z. Nashed and X. Li (eds.), World Scientific, 2018, pp. 307–318.
+ M.
+ Z.
+ Nashed and X.
+ Li (eds.),
+ World Scientific,
+ 2018,
+ pp.
+ 307–318.
 \end_layout
 
 \end_inset
@@ -4520,7 +4541,8 @@ L.
 \uwave default
 \noun default
 \color inherit
- J. Symbolic Comput
+ J.
+ Symbolic Comput
 \family roman
 \series medium
 \shape up
@@ -4927,8 +4949,7 @@ Sci.
 \noun off
 \color none
  (2016),
- Article
- 112203.
+ Article 112203.
 \end_layout
 
 \end_inset
@@ -5755,7 +5776,8 @@ L.
 \uwave off
 \noun off
 \color none
-, and V.
+,
+ and V.
  H.
  Moll,
  The unimodality of a polynomial coming from a rational integral.
@@ -6127,7 +6149,13 @@ Spec.
 \uwave off
 \noun off
 \color none
-Z. Zhang, H. Sun, L. Peng, and 
+Z.
+ Zhang,
+ H.
+ Sun,
+ L.
+ Peng,
+ and 
 \family default
 \series bold
 \shape default
@@ -6892,7 +6920,11 @@ July 10
 
 \size scriptsize
 \emph on
-SIAM Annual Meeting (AN26), Cleveland, OH, U.S.A., July 6–10.
+SIAM Annual Meeting (AN26),
+ Cleveland,
+ OH,
+ U.S.A.,
+ July 6–10.
 \end_layout
 
 \end_inset
@@ -7127,7 +7159,12 @@ Aug.
 
 \size scriptsize
 \emph on
-Third Joint SIAM/CAIMS Annual Meetings (AN25), Montréal, QC, Canada, July 28–Aug. 1.
+Third Joint SIAM/CAIMS Annual Meetings (AN25),
+ Montréal,
+ QC,
+ Canada,
+ July 28–Aug.
+ 1.
 \end_layout
 
 \end_inset
@@ -9151,7 +9188,7 @@ Orthogonal Polynomials for Bernoulli and Euler Polynomials
 \size footnotesize
 \emph on
 Jan.
- 7
+ 14
 \end_layout
 
 \end_inset
@@ -10202,7 +10239,10 @@ Dec.
 
 \size scriptsize
 \emph on
-Laboratoire des signaux et systèmes, Université Paris-Sud (Paris XI), Orsay, France.
+Laboratoire des signaux et systèmes,
+ Université Paris-Sud (Paris XI),
+ Orsay,
+ France.
 \end_layout
 
 \end_inset
@@ -10999,7 +11039,11 @@ Jan.
 
 \size scriptsize
 \emph on
-Invited Seminar Talk, Laboratoire des signaux et systèmes, Université Paris-Sud (Paris XI), Orsay, France.
+Invited Seminar Talk,
+ Laboratoire des signaux et systèmes,
+ Université Paris-Sud (Paris XI),
+ Orsay,
+ France.
 \end_layout
 
 \end_inset
@@ -11060,8 +11104,8 @@ Honors and Awards
 \begin_inset Text
 
 \begin_layout Plain Layout
-Third Prize, ``Teaching in the Era of AI''
- (RMB 3,000)
+Third Prize,
+ ``Teaching in the Era of AI'' (RMB 3,000)
 \end_layout
 
 \end_inset
@@ -11345,7 +11389,8 @@ China
 \begin_inset Text
 
 \begin_layout Plain Layout
-Second Prize, China Aerospace Science and Technology Corporation (CASC) Scholarship
+Second Prize,
+ China Aerospace Science and Technology Corporation (CASC) Scholarship
 \begin_inset space \hfill{}
 \end_inset
 
@@ -11395,23 +11440,27 @@ TEACHING
 \end_inset
 
 SUMMARY 
-
 \series bold
 29
 \series default
- regular sections, 
+ regular sections,
+ 
 \series bold
 1
 \series default
- mini-term course, 
+ mini-term course,
+ 
 \series bold
 1
 \series default
- reading course, and 
+ reading course,
+ and 
 \series bold
 6
 \series default
- independent study sections at Duke Kunshan University (DKU), Dalhousie University (Dal), and Tulane University (TU).
+ independent study sections at Duke Kunshan University (DKU),
+ Dalhousie University (Dal),
+ and Tulane University (TU).
  
 \begin_inset VSpace -15bp
 \end_inset
@@ -12097,7 +12146,8 @@ Long Calculus II
 \begin_inset Text
 
 \begin_layout Plain Layout
-Spring 2016, Summer 2014
+Spring 2016,
+ Summer 2014
 \end_layout
 
 \end_inset
@@ -12228,7 +12278,9 @@ Fall 2015
 \begin_layout Plain Layout
 
 \series bold
-Mini-term, Reading, and Independent Study Courses
+Mini-term,
+ Reading,
+ and Independent Study Courses
 \end_layout
 
 \end_inset
@@ -12820,7 +12872,7 @@ Journal of Symbolic Computation
 Judge
 \series default
 ,
- Jiangsu regional round of the China Undergraduate Mathematical Contest in Modeling (CUMCM),
+ Jiangsu provincial round of the China Undergraduate Mathematical Contest in Modeling (CUMCM),
  Nanjing Forestry University,
  Nanjing,
  China,
@@ -12835,7 +12887,7 @@ Judge
 \begin_inset Text
 
 \begin_layout Plain Layout
-2025–2026
+2025&2026
 \end_layout
 
 \end_inset
@@ -12855,7 +12907,7 @@ Judge
 \begin_layout Plain Layout
 
 \series bold
-Minisymposium organizer
+SIAM Minisymposium organizer
 \series default
 ,
  
@@ -12863,7 +12915,10 @@ Minisymposium organizer
 Special Functions with Applications in Number Theory and Combinatorics
 \shape default
 .
-\begin_inset Newline newline
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Formula $\bullet$
 \end_inset
 
 SIAM Annual Meeting,
@@ -12875,11 +12930,16 @@ SIAM Annual Meeting,
 \begin_inset Newline newline
 \end_inset
 
-Third Joint SIAM/CAIMS Annual Meetings,
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ Third Joint SIAM/CAIMS Annual Meetings,
  Montréal,
  QC,
  July 28–August 1,
- 2025.
+ 2025 (MS130,
+ four talks).
 \end_layout
 
 \end_inset
@@ -14893,7 +14953,10 @@ Served as primary advisor to
 \series bold
 29 DKU undergraduates
 \series default
- (classes of 2022–2030), helping them plan coursework, explore careers, and apply to graduate school.
+ (classes of 2022–2030),
+ helping them plan coursework,
+ explore careers,
+ and apply to graduate school.
 \end_layout
 
 \end_inset
@@ -14976,7 +15039,11 @@ Student Coauthors
 \begin_inset Text
 
 \begin_layout Plain Layout
-Coauthored four published papers [29, 35, 38, 39] and two submitted manuscripts [41, 42] with 
+Coauthored four published papers [29,
+ 35,
+ 38,
+ 39] and two submitted manuscripts [41,
+ 42] with 
 \series bold
 seven DKU undergraduates
 \series default
@@ -15023,7 +15090,12 @@ https://ugstudies.dukekunshan.edu.cn/student-summer-research-program/
 \begin_inset Text
 
 \begin_layout Plain Layout
-Mentored DKU Summer Research Scholars in 2022, 2023, and 2026. Supervised Yihang Yin and Wangwei Zhao on Hankel determinants in 2026. The project led to [41] with Yin and [42] with Zhao and Kehan Chen, who joined later.
+Mentored DKU Summer Research Scholars in 2022,
+ 2023,
+ and 2026.
+ Supervised Yihang Yin and Wangwei Zhao on Hankel determinants in 2026.
+ The project led to [41] with Yin and [42] with Zhao and Kehan Chen,
+ who joined later.
 \end_layout
 
 \end_inset
@@ -15146,8 +15218,8 @@ status open
 \begin_layout Plain Layout
 
 \shape slanted
-Languages: 
- 
+Languages:
+  
 \end_layout
 
 \end_inset
@@ -15246,7 +15318,8 @@ LaTeX
 \begin_layout Plain Layout
 
 \emph on
-Packages: 
+Packages:
+ 
 \end_layout
 
 \end_inset
@@ -15255,7 +15328,8 @@ Packages:
 \begin_inset Text
 
 \begin_layout Plain Layout
-Zonal polynomials (with C. Koutschan)
+Zonal polynomials (with C.
+ Koutschan)
 \end_layout
 
 \end_inset

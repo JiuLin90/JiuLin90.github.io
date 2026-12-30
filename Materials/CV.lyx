@@ -12872,7 +12872,7 @@ Journal of Symbolic Computation
 Judge
 \series default
 ,
- Jiangsu regional round of the China Undergraduate Mathematical Contest in Modeling (CUMCM),
+ Jiangsu provincial round of the China Undergraduate Mathematical Contest in Modeling (CUMCM),
  Nanjing Forestry University,
  Nanjing,
  China,
@@ -12887,7 +12887,7 @@ Judge
 \begin_inset Text
 
 \begin_layout Plain Layout
-2025–2026
+2025&2026
 \end_layout
 
 \end_inset
@@ -12907,18 +12907,19 @@ Judge
 \begin_layout Plain Layout
 
 \series bold
-Minisymposium organizer
-\series default
-,
+SIAM Minisymposium organizer
+\end_layout
+
+\begin_layout Plain Layout
+\begin_inset Formula $\bullet$
+\end_inset
+
  
 \shape italic
 Special Functions with Applications in Number Theory and Combinatorics
 \shape default
-.
-\begin_inset Newline newline
-\end_inset
-
-SIAM Annual Meeting,
+,
+ SIAM Annual Meeting,
  Cleveland,
  OH,
  July 10,
@@ -12927,11 +12928,21 @@ SIAM Annual Meeting,
 \begin_inset Newline newline
 \end_inset
 
-Third Joint SIAM/CAIMS Annual Meetings,
+
+\begin_inset Formula $\bullet$
+\end_inset
+
+ 
+\shape italic
+Special Functions with Applications in Number Theory and Combinatorics
+\shape default
+,
+ Third Joint SIAM/CAIMS Annual Meetings,
  Montréal,
  QC,
  July 28–August 1,
- 2025.
+ 2025 (MS130,
+ four talks).
 \end_layout
 
 \end_inset
