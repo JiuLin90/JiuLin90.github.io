@@ -1948,8 +1948,27 @@ From 2020 to 2026, my mean instructor rating at DKU rose from
 
 \begin_layout Standard
 
-\begin_inset ERT
+\begin_inset Box Frameless
+position "b"
+hor_pos "c"
+has_inner_box 1
+inner_pos "c"
+use_parbox 0
+use_makebox 0
+width "100line%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
 status collapsed
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status open
 
 \begin_layout Plain Layout
 
@@ -2271,6 +2290,9 @@ par
 
 \backslash
 endgroup
+\end_layout
+
+\end_inset
 \end_layout
 
 \end_inset
