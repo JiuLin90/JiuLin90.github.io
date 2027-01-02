@@ -1,5 +1,5 @@
-#LyX 2.4 created this file. For more info see https://www.lyx.org/
-\lyxformat 620
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
 \begin_document
 \begin_header
 \save_transient_properties true
@@ -27,6 +27,8 @@
 \setlength{\parskip}{4.2pt}
 \linespread{1.008}
 
+\usepackage{pdfpages}
+
 % Title and footer
 \makeatletter
 \renewcommand{\maketitle}{%
@@ -40,7 +42,7 @@
 \pagestyle{fancy}
 \fancyhf{}
 \renewcommand{\headrulewidth}{0pt}
-\fancyfoot[L]{\small\textcolor{muted}{Lin Jiu\enspace /\enspace Teaching and Mentoring Statement}}
+\fancyfoot[L]{\small\textcolor{muted}{Lin Jiu\enspace /\enspace Teaching and Mentoring Dossier}}
 \fancyfoot[R]{\small\textcolor{muted}{January 2027\qquad\thepage}}
 
 % Standard sections and subsections, with bookmarks for unnumbered headings
@@ -191,9 +193,66 @@
       ..controls (3671,335) and (3643,424)..(3623,519) ..controls (3633,542) and (3643,566)..(3652,590) --(3802,590)
       ..controls (3789,465) and (3762,354)..(3712,257) --cycle;
   \end{tikzpicture}}}
+
+% Internal links from the Appendix C guide to the attached PDF pages.
+\newcommand{\reviewlink}[2]{%
+  \hyperlink{#1}{\textcolor{instructorblue}{\textbf{#2}}}}
+\AtBeginEnvironment{tabular*}{%
+  \ifnum\value{section}=3\relax
+    \normalsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.37}%
+  \fi}
+
+% Keep syllabus web and email links active when the source bundle is available.
+\InputIfFileExists{Courses/SyllabusLinks.tex}{}{}
+
+% Show a clear notice if this file has been opened outside its source folder.
+\usepackage{letltxmacro}
+\LetLtxMacro{\attachcoursepdf}{\includepdf}
+\newif\ifnoticeshown
+\renewcommand{\includepdf}[2][]{%
+  \IfFileExists{#2.pdf}{\attachcoursepdf[#1]{#2}}{%
+    \ifnoticeshown\else
+      \global\noticeshowntrue
+      \par\medskip{\small\color{inkblue}\bfseries Incomplete preview.\enspace
+      Open the LyX file from the extracted source ZIP with the
+      \texttt{Courses} and \texttt{Evidence} folders alongside it.\par}%
+      \PackageWarningNoLine{Portfolio}{Course PDFs missing. Incomplete preview}%
+    \fi}}
+
+% Typesetting for the two pages of supporting documents.
+\newcommand{\recordframe}[1]{\begingroup\setlength{\fboxsep}{8pt}\setlength{\fboxrule}{.55pt}\fcolorbox{gridline}{white}{#1}\endgroup}
+% The complete ZIP includes the course files and all four images.
+\newcommand{\checkdossierfiles}{%
+  \ifnoticeshown
+    \renewcommand{\includegraphics}[2][]{\textit{See the source ZIP for the supporting document.}}%
+  \fi}
+\newcommand{\dossierjump}[1]{\hyperlink{dossierAwards}{\textcolor{instructorblue}{\textbf{#1}}}}
 \end_preamble
 \use_default_options true
 \maintain_unincluded_children no
+\begin_local_layout
+Format 104
+InsetLayout Flex:CourseLink
+  LyXType custom
+  LabelString "Course link"
+  LatexType command
+  LatexName reviewlink
+  Decoration classic
+  MultiPar false
+  ResetsFont false
+  Argument 1
+    LabelString "Page"
+    Tooltip "Target in the attached PDF, e.g. calcS.3"
+    Mandatory 1
+    AutoInsert 1
+    PassThru 1
+  EndArgument
+  Font
+    Color blue
+    Series Bold
+  EndFont
+End
+\end_local_layout
 \language american
 \language_package default
 \inputencoding ascii
@@ -217,10 +276,12 @@
 \output_sync 0
 \bibtex_command default
 \index_command default
+\float_placement class
+\float_alignment class
 \paperfontsize 11
 \spacing single
 \use_hyperref true
-\pdf_title "Teaching and Mentoring Statement"
+\pdf_title "Teaching and Mentoring Dossier"
 \pdf_author "Lin Jiu"
 \pdf_bookmarks true
 \pdf_bookmarksnumbered false
@@ -232,7 +293,7 @@
 \pdf_backref false
 \pdf_pdfusetitle false
 \pdf_quoted_options "urlcolor=instructorblue, linkcolor=black, citecolor=black"
-\papersize letterpaper
+\papersize default
 \use_geometry false
 \use_package amsmath 1
 \use_package amssymb 1
@@ -251,11 +312,19 @@
 \use_indices false
 \paperorientation portrait
 \suppress_date true
-\justification true
-\use_refstyle 0
+\justification default
+\crossref_package prettyref
 \use_formatted_ref 0
 \use_minted 0
 \use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
 \index Index
 \shortcut idx
 \color #008000
@@ -281,6 +350,7 @@
 \html_be_strict false
 \docbook_table_output 0
 \docbook_mathml_prefix 1
+\docbook_mathml_version 0
 \end_header
 
 \begin_body
@@ -309,6 +379,8 @@ Zilu
 Should I put what I learn into practice at once?
 \begin_inset Quotes erd
 \end_inset
+
+
 \end_layout
 
 \begin_layout Description
@@ -319,6 +391,8 @@ Confucius
 Consult your father and elder brothers first.
 \begin_inset Quotes erd
 \end_inset
+
+
 \end_layout
 
 \begin_layout Description
@@ -333,6 +407,8 @@ You
 Should I put what I learn into practice at once?
 \begin_inset Quotes erd
 \end_inset
+
+
 \end_layout
 
 \begin_layout Description
@@ -340,17 +416,22 @@ Confucius
 \begin_inset Quotes eld
 \end_inset
 
-Yes, act at once.
+Yes,
+ act at once.
 \begin_inset Quotes erd
 \end_inset
+
+
 \end_layout
 
 \begin_layout Standard
 \begin_inset space \hfill{}
 \end_inset
 
+
 \size footnotesize
 —
+
 \begin_inset space \thinspace{}
 \end_inset
 
@@ -358,10 +439,13 @@ Adapted from the
 \emph on
 Analects
 \emph default
-, 11.22
+,
+ 11.22
 \begin_inset space \hspace*{}
 \length 8line%
 \end_inset
+
+
 \end_layout
 
 \begin_layout Section*
@@ -373,7 +457,8 @@ Confucius explains to Gongxi Hua that Zilu rushes ahead while Ran
 \begin_inset space ~
 \end_inset
 
-You holds back. The Song scholar 
+You holds back.
+ The Song scholar 
 \begin_inset CommandInset href
 LatexCommand href
 name "Cheng Yi"
@@ -387,13 +472,15 @@ literal "false"
 status collapsed
 
 \begin_layout Plain Layout
+
 \backslash
 teachphrase{}
 \end_layout
 
 \end_inset
 
-, 
+,
+ 
 \begin_inset Quotes eld
 \end_inset
 
@@ -401,27 +488,55 @@ tailoring instruction to the individual learner.
 \begin_inset Quotes erd
 \end_inset
 
- For me, this means being willing to adjust how I teach to suit the student, the topic, and the pace of the course. My aim is to help students develop independent mathematical judgment. When generative AI can supply answers and explanations, what should I teach, and how?
+ For me,
+ this means being willing to adjust how I teach to suit the student,
+ the topic,
+ and the pace of the course.
+ My aim is to help students develop independent mathematical judgment.
+ When generative AI can supply answers and explanations,
+ what should I teach,
+ and how?
 \end_layout
 
 \begin_layout Standard
-At Tulane, I taught Long Calculus, which spread Calculus
+At Tulane,
+ I taught Long Calculus,
+ which spread Calculus
 \begin_inset space ~
 \end_inset
 
-I over two semesters, and Consolidated Calculus (Appendix
+I over two semesters,
+ and Consolidated Calculus (Appendix
 \begin_inset space ~
 \end_inset
 
-A). At Duke Kunshan University (DKU), Introductory Calculus devotes seven weeks each to differentiation and integration. To sustain practice at that pace, I build review into new work. In the first integration lab, students use the chain rule to check an antiderivative.
+A).
+ At Duke Kunshan University (DKU),
+ Introductory Calculus devotes seven weeks each to differentiation and integration.
+ To sustain practice at that pace,
+ I build review into new work.
+ In the first integration lab,
+ students use the chain rule to check an antiderivative.
 \end_layout
 
 \begin_layout Standard
-I use exit tickets to decide when to slow down. In Multivariable Calculus, several of the 38 tickets I read asked why position and velocity were perpendicular. My circle was centered at the origin, so the position vector was a radius. I had made a special case look general. Their questions led to a new exercise. Shift the circle one unit to the right. Where are the vectors still perpendicular?
+I use exit tickets to decide when to slow down.
+ In Multivariable Calculus,
+ several of the 38 tickets I read asked why position and velocity were perpendicular.
+ My circle was centered at the origin,
+ so the position vector was a radius.
+ I had made a special case look general.
+ Their questions led to a new exercise.
+ Shift the circle one unit to the right.
+ Where are the vectors still perpendicular?
 \end_layout
 
 \begin_layout Standard
-When a student struggles with a difference quotient, I ask for the last line they can justify. That line helps me decide whether to revisit factoring, discuss the limit, or wait.
+When a student struggles with a difference quotient,
+ I ask for the last line they can justify.
+ That line helps me decide whether to revisit factoring,
+ discuss the limit,
+ or wait.
 \end_layout
 
 \begin_layout Section*
@@ -448,11 +563,15 @@ backgroundcolor "none"
 status open
 
 \begin_layout Plain Layout
-The Oracle asks Neo to understand his choice. When AI supplies both an answer and an explanation, how can I help students understand the reasoning?
+The Oracle asks Neo to understand his choice.
+ When AI supplies both an answer and an explanation,
+ how can I help students understand the reasoning?
 \end_layout
 
 \begin_layout Plain Layout
-I ask them to justify a step, change one assumption, and see if the same reasoning still works.
+I ask them to justify a step,
+ change one assumption,
+ and see if the same reasoning still works.
 \end_layout
 
 \end_inset
@@ -460,6 +579,7 @@ I ask them to justify a step, change one assumption, and see if the same reasoni
 
 \begin_inset space \hfill{}
 \end_inset
+
 
 \begin_inset Box Frameless
 position "c"
@@ -480,6 +600,7 @@ backgroundcolor "none"
 status open
 
 \begin_layout Quote
+
 \series bold
 Neo
 \series default
@@ -491,12 +612,16 @@ Neo
 \begin_inset Quotes eld
 \end_inset
 
-But if you already know, how can I make a choice?
+But if you already know,
+ how can I make a choice?
 \begin_inset Quotes erd
 \end_inset
+
+
 \end_layout
 
 \begin_layout Quote
+
 \series bold
 The Oracle
 \series default
@@ -511,11 +636,15 @@ The Oracle
 … You're here to try to understand why you made it.
 \begin_inset Quotes erd
 \end_inset
+
+
 \end_layout
 
 \begin_layout Quote
+
 \size footnotesize
 —
+
 \begin_inset space \thinspace{}
 \end_inset
 
@@ -527,10 +656,13 @@ The Matrix Reloaded
 \end_layout
 
 \end_inset
+
+
 \end_layout
 
 \begin_layout Standard
-Students use AI in their reports. I used it to help adapt two calculus labs for the web.
+Students use AI in their reports.
+ I used it to help adapt two calculus labs for the web.
 \begin_inset Foot
 status collapsed
 
@@ -562,7 +694,8 @@ literal "false"
 
 \end_inset
 
-. See my 
+.
+ See my 
 \begin_inset CommandInset href
 LatexCommand href
 name "course list"
@@ -576,50 +709,69 @@ literal "false"
 
 \end_inset
 
+
 \end_layout
 
 \begin_layout Itemize
 
 \series bold
 AI Study Reports.
+
 \series default
- Students pose a question, probe one step in the AI's reply, and write their own conclusion. In my sample report for Complex Analysis, the student has already integrated 
+ Students pose a question,
+ probe one step in the AI's reply,
+ and write their own conclusion.
+ In my sample report for Complex Analysis,
+ the student has already integrated 
 \begin_inset Formula $1/z$
 \end_inset
 
- around two circles. Why does the interior matter if we integrate only along the curve? The student recognizes that an upper bound alone cannot settle the question and asks why the contributions do not cancel. In an independent check, the student shows that for 
-\begin_inset Formula $1/z^2$
+ around two circles.
+ Why does the interior matter if we integrate only along the curve?
+ The student recognizes that an upper bound alone cannot settle the question and asks why the contributions do not cancel.
+ In an independent check,
+ the student shows that for 
+\begin_inset Formula $1/z^{2}$
 \end_inset
 
- on the unit circle, they cancel in pairs.
+ on the unit circle,
+ they cancel in pairs.
 \end_layout
 
 \begin_layout Itemize
 
 \series bold
 Differentiation Game.
+
 \series default
  In Introductory Calculus
 \begin_inset space ~
 \end_inset
 
-I, one student sets a problem, another solves it, and a third checks the answer. Could 
+I,
+ one student sets a problem,
+ another solves it,
+ and a third checks the answer.
+ Could 
 \begin_inset Formula $2x\sin x$
 \end_inset
 
  be the derivative of 
-\begin_inset Formula $(x^2+3)\sin x$
+\begin_inset Formula $(x^{2}+3)\sin x$
 \end_inset
 
-? Near zero the function behaves like 
+?
+ Near zero the function behaves like 
 \begin_inset Formula $3x$
 \end_inset
 
-. Its slope at zero is 
+.
+ Its slope at zero is 
 \begin_inset Formula $3$
 \end_inset
 
-, but the proposed derivative gives 
+,
+ but the proposed derivative gives 
 \begin_inset Formula $0$
 \end_inset
 
@@ -630,25 +782,29 @@ I, one student sets a problem, another solves it, and a third checks the answer.
 
 \series bold
 Choose the Integration Method.
+
 \series default
  In Introductory Calculus
 \begin_inset space ~
 \end_inset
 
-II, I ask students to choose methods for fifteen integrals without evaluating them. Compare 
-\begin_inset Formula $\int xe^x\,dx$
+II,
+ I ask students to choose methods for fifteen integrals without evaluating them.
+ Compare 
+\begin_inset Formula $\int xe^{x}\,dx$
 \end_inset
 
  and 
-\begin_inset Formula $\int xe^{x^2}\,dx$
+\begin_inset Formula $\int xe^{x^{2}}\,dx$
 \end_inset
 
-. Why does changing the exponent from 
+.
+ Why does changing the exponent from 
 \begin_inset Formula $x$
 \end_inset
 
  to 
-\begin_inset Formula $x^2$
+\begin_inset Formula $x^{2}$
 \end_inset
 
  lead us from integration by parts to substitution?
@@ -657,6 +813,8 @@ II, I ask students to choose methods for fifteen integrals without evaluating th
 \begin_layout Standard
 \begin_inset Newpage newpage
 \end_inset
+
+
 \end_layout
 
 \begin_layout Section*
@@ -664,19 +822,37 @@ Student feedback and teaching development
 \end_layout
 
 \begin_layout Standard
-In 2015, a Tulane student wanted more chances to give feedback during class. Four years later, a Dalhousie student explained that having lecture notes made it easier to follow the mathematics on the board. I think of both comments when I prepare a handout. What do students need on the page to follow the argument? Where should I pause and let them work out the next step?
+In 2015,
+ a Tulane student wanted more chances to give feedback during class.
+ Four years later,
+ a Dalhousie student explained that having lecture notes made it easier to follow the mathematics on the board.
+ I think of both comments when I prepare a handout.
+ What do students need on the page to follow the argument?
+ Where should I pause and let them work out the next step?
 \end_layout
 
 \begin_layout Standard
-At DKU, I leave space in my handouts for students to work through examples. Their exit tickets tell me which steps to revisit. In 2026, a student in Introductory Calculus
+At DKU,
+ I leave space in my handouts for students to work through examples.
+ Their exit tickets tell me which steps to revisit.
+ In 2026,
+ a student in Introductory Calculus
 \begin_inset space ~
 \end_inset
 
-I described using the tickets to plan an independent review. I had designed the tickets to help me decide what to teach next. I now ask whether writing one helps a student decide what to study next.
+I described using the tickets to plan an independent review.
+ I had designed the tickets to help me decide what to teach next.
+ I now ask whether writing one helps a student decide what to study next.
 \end_layout
 
 \begin_layout Standard
-In the Differentiation Game, a student can challenge a classmate's solution. An exit ticket gives the same student a chance to ask a question privately. Both are ways to participate. In my DKU evaluations, encouragement to participate rose from 3.88 in 2020 to 4.56 in 2026, the largest gain among the five instructor items (Appendix
+In the Differentiation Game,
+ a student can challenge a classmate's solution.
+ An exit ticket gives the same student a chance to ask a question privately.
+ Both are ways to participate.
+ In my DKU evaluations,
+ encouragement to participate rose from 3.88 in 2020 to 4.56 in 2026,
+ the largest gain among the five instructor items (Appendix
 \begin_inset space ~
 \end_inset
 
@@ -688,24 +864,33 @@ Undergraduate research and mentoring
 \end_layout
 
 \begin_layout Standard
-In class, I ask students to choose a method. In research, I want them to choose the question.
+In class,
+ I ask students to choose a method.
+ In research,
+ I want them to choose the question.
 \end_layout
 
 \begin_layout Standard
-I began work on my first paper in the spring of 2005, my second semester at Beijing Institute of Technology. That collaboration with Huafei Sun led to 
+I began work on my first paper in the spring of 2005,
+ my second semester at Beijing Institute of Technology.
+ That collaboration with Huafei Sun led to 
 \emph on
 On minimal homothetical hypersurfaces
 \emph default
-, published in 2007 (CV
+,
+ published in 2007 (CV
 \begin_inset space ~
 \end_inset
 
-2). Through summer research and capstone projects at DKU, I want students to have the same early opportunity to work on a question whose answer I would like to know myself.
+2).
+ Through summer research and capstone projects at DKU,
+ I want students to have the same early opportunity to work on a question whose answer I would like to know myself.
 \begin_inset Foot
 status collapsed
 
 \begin_layout Plain Layout
-At DKU, 
+At DKU,
+ 
 \begin_inset CommandInset href
 LatexCommand href
 name "Summer Research Scholars (SRS)"
@@ -714,7 +899,8 @@ literal "false"
 
 \end_inset
 
- pairs students with faculty mentors. In 
+ pairs students with faculty mentors.
+ In 
 \begin_inset CommandInset href
 LatexCommand href
 name "Signature Work (SW)"
@@ -723,10 +909,12 @@ literal "false"
 
 \end_inset
 
-, students pursue a question of their own through a capstone project.
+,
+ students pursue a question of their own through a capstone project.
 \end_layout
 
 \end_inset
+
 
 \end_layout
 
@@ -750,11 +938,19 @@ backgroundcolor "none"
 status open
 
 \begin_layout Plain Layout
-I mentored DKU Summer Research Scholars in 2022, 2023, and 2026. In 2024, Karl Dilcher and I mentored two Dalhousie undergraduates on cyclotomic polynomials. In our 2026 DKU project, students could begin by computing small Hankel determinants in SageMath or Mathematica.
+I mentored DKU Summer Research Scholars in 2022,
+ 2023,
+ and 2026.
+ In 2024,
+ Karl Dilcher and I mentored two Dalhousie undergraduates on cyclotomic polynomials.
+ In our 2026 DKU project,
+ students could begin by computing small Hankel determinants in SageMath or Mathematica.
 \end_layout
 
 \begin_layout Plain Layout
-I sometimes see the next step in a proof. The harder judgment is whether to say so. A hint that helps a student take that step one week may take it away the next.
+I sometimes see the next step in a proof.
+ The harder judgment is whether to say so.
+ A hint that helps a student take that step one week may take it away the next.
 \end_layout
 
 \end_inset
@@ -762,6 +958,7 @@ I sometimes see the next step in a proof. The harder judgment is whether to say 
 
 \begin_inset space \hfill{}
 \end_inset
+
 
 \begin_inset Box Frameless
 position "c"
@@ -782,9 +979,9 @@ backgroundcolor "none"
 status open
 
 \begin_layout Quote
+
 \series bold
 Who asks the next question?
-\series default
 \end_layout
 
 \begin_layout Quote
@@ -800,22 +997,34 @@ What question would you pursue next?
 \end_layout
 
 \end_inset
+
+
 \end_layout
 
 \begin_layout Itemize
 
 \series bold
 Undergraduate coauthors.
+
 \series default
- I have published five papers with undergraduates, four with DKU students (CV
+ I have published five papers with undergraduates,
+ four with DKU students (CV
 \begin_inset space ~
 \end_inset
 
-7, 29, 35, 38, 39). Our 2026 summer project led to two submitted manuscripts. Yihang Yin and I studied Hankel determinants and Jacobi continued fractions (CV
+7,
+ 29,
+ 35,
+ 38,
+ 39).
+ Our 2026 summer project led to two submitted manuscripts.
+ Yihang Yin and I studied Hankel determinants and Jacobi continued fractions (CV
 \begin_inset space ~
 \end_inset
 
-41). With Kehan Chen and Wangwei Zhao, I investigated two half-degree phenomena in Hankel determinants (CV
+41).
+ With Kehan Chen and Wangwei Zhao,
+ I investigated two half-degree phenomena in Hankel determinants (CV
 \begin_inset space ~
 \end_inset
 
@@ -826,17 +1035,25 @@ Undergraduate coauthors.
 
 \series bold
 Advising and Signature Work.
+
 \series default
- I have served as primary academic advisor to 29 DKU undergraduates and mentored 10 students across 11 enrollments in Signature Work, our undergraduate capstone. Two projects produced Mathematica packages, one for the method of brackets and one for weakly increasing trees.
+ I have served as primary academic advisor to 29 DKU undergraduates and mentored 10 students across 11 enrollments in Signature Work,
+ our undergraduate capstone.
+ Two projects produced Mathematica packages,
+ one for the method of brackets and one for weakly increasing trees.
 \end_layout
 
 \begin_layout Standard
-Students present work in progress at the Discrete Math Seminar I organize. When a student asks a question I had not thought to ask, I know it is time to follow their lead.
+Students present work in progress at the Discrete Math Seminar I organize.
+ When a student asks a question I had not thought to ask,
+ I know it is time to follow their lead.
 \end_layout
 
 \begin_layout Standard
 \begin_inset Newpage newpage
 \end_inset
+
+
 \end_layout
 
 \begin_layout Section
@@ -849,7 +1066,10 @@ My
 \series bold
 29 regular course sections
 \series default
- span three universities. At DKU, I led workshops on MaxHub and WeBWorK. This spring I teach Introductory Calculus
+ span three universities.
+ At DKU,
+ I led workshops on MaxHub and WeBWorK.
+ This spring I teach Introductory Calculus
 \begin_inset space ~
 \end_inset
 
@@ -872,6 +1092,7 @@ Regular courses
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 Course
 \end_layout
@@ -882,6 +1103,7 @@ Course
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 Title
 \end_layout
@@ -892,6 +1114,7 @@ Title
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 Terms or sections
 \end_layout
@@ -900,10 +1123,11 @@ Terms or sections
 </cell>
 </row>
 <row topspace="2pt" interlinespace="2pt">
-<cell multicolumn="1" alignment="left" valignment="top" special="@{}>{\color{inkblue}}l@{}" usebox="none">
+<cell multicolumn="1" alignment="left" valignment="top" usebox="none" special="@{}>{\color{inkblue}}l@{}">
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 Duke Kunshan University
 \end_layout
@@ -943,7 +1167,8 @@ MATH 101A
 \begin_inset Text
 
 \begin_layout Plain Layout
-Introductory Calculus I: Differentiation
+Introductory Calculus I:
+ Differentiation
 \end_layout
 
 \end_inset
@@ -972,7 +1197,8 @@ MATH 101B
 \begin_inset Text
 
 \begin_layout Plain Layout
-Introductory Calculus II: Integration
+Introductory Calculus II:
+ Integration
 \end_layout
 
 \end_inset
@@ -1191,10 +1417,11 @@ Fall 2024 and Spring 2027
 </cell>
 </row>
 <row topspace="2pt" interlinespace="2pt">
-<cell multicolumn="1" alignment="left" valignment="top" special="@{}>{\color{inkblue}}l@{}" usebox="none">
+<cell multicolumn="1" alignment="left" valignment="top" usebox="none" special="@{}>{\color{inkblue}}l@{}">
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 Dalhousie University
 \end_layout
@@ -1279,10 +1506,11 @@ Winter 2019
 </cell>
 </row>
 <row topspace="2pt" interlinespace="2pt">
-<cell multicolumn="1" alignment="left" valignment="top" special="@{}>{\color{inkblue}}l@{}" usebox="none">
+<cell multicolumn="1" alignment="left" valignment="top" usebox="none" special="@{}>{\color{inkblue}}l@{}">
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 Tulane University
 \end_layout
@@ -1396,11 +1624,16 @@ Fall 2015
 </cell>
 </row>
 </lyxtabular>
+
 \end_inset
+
+
 \end_layout
 
 \begin_layout Subsection*
-Mini-term, reading, and independent study courses
+Mini-term,
+ reading,
+ and independent study courses
 \end_layout
 
 \begin_layout Standard
@@ -1415,6 +1648,7 @@ Mini-term, reading, and independent study courses
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 Course
 \end_layout
@@ -1425,6 +1659,7 @@ Course
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 Title
 \end_layout
@@ -1435,6 +1670,7 @@ Title
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 Term
 \end_layout
@@ -1443,10 +1679,11 @@ Term
 </cell>
 </row>
 <row topspace="2pt" interlinespace="2pt">
-<cell multicolumn="1" alignment="left" valignment="top" special="@{}>{\color{inkblue}}l@{}" usebox="none">
+<cell multicolumn="1" alignment="left" valignment="top" usebox="none" special="@{}>{\color{inkblue}}l@{}">
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 Duke Kunshan University
 \end_layout
@@ -1676,10 +1913,11 @@ Fall 2021
 </cell>
 </row>
 <row topspace="2pt" interlinespace="2pt">
-<cell multicolumn="1" alignment="left" valignment="top" special="@{}>{\color{inkblue}}l@{}" usebox="none">
+<cell multicolumn="1" alignment="left" valignment="top" usebox="none" special="@{}>{\color{inkblue}}l@{}">
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 Dalhousie University
 \end_layout
@@ -1739,7 +1977,10 @@ Winter 2025
 </cell>
 </row>
 </lyxtabular>
+
 \end_inset
+
+
 \end_layout
 
 \begin_layout Subsection*
@@ -1758,6 +1999,7 @@ Selected teaching awards and grants
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 Year
 \end_layout
@@ -1768,6 +2010,7 @@ Year
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 Institution
 \end_layout
@@ -1778,6 +2021,7 @@ Institution
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 Award or grant
 \end_layout
@@ -1808,7 +2052,8 @@ DKU
 \begin_inset Text
 
 \begin_layout Plain Layout
-Third prize, 
+Third Prize,
+ 
 \emph on
 Teaching in the Era of AI
 \emph default
@@ -1827,7 +2072,7 @@ Teaching in the Era of AI
 \begin_inset Text
 
 \begin_layout Plain Layout
-2023–2024
+2022–2023
 \end_layout
 
 \end_inset
@@ -1845,7 +2090,11 @@ DKU
 \begin_inset Text
 
 \begin_layout Plain Layout
-Faculty Learning Community Grant to compare teaching across disciplines
+Faculty Learning Community Grant for Course Redesign (RMB
+\begin_inset space ~
+\end_inset
+
+10,000)
 \end_layout
 
 \end_inset
@@ -1874,7 +2123,7 @@ DKU
 \begin_inset Text
 
 \begin_layout Plain Layout
-Center for Teaching and Learning grant to study Gradescope (US$2,000)
+Gradescope Research Project Grant (US$2,000)
 \end_layout
 
 \end_inset
@@ -1910,12 +2159,17 @@ Excellent Graduate Student Teacher
 </cell>
 </row>
 </lyxtabular>
+
 \end_inset
+
+
 \end_layout
 
 \begin_layout Standard
 \begin_inset Newpage newpage
 \end_inset
+
+
 \end_layout
 
 \begin_layout Section
@@ -1923,7 +2177,15 @@ Student Evaluations and Teaching Development
 \end_layout
 
 \begin_layout Standard
-In 2015, a calculus student at Tulane wished I had asked for feedback more often during class. In 2019, a Dalhousie student explained that having lecture notes made it easier to follow the mathematics on the board. At DKU, I leave space in my handouts for students to work through examples. I use exit tickets to decide what to revisit in class. In 2026, a student in MATH
+In 2015,
+ a calculus student at Tulane wished I had asked for feedback more often during class.
+ In 2019,
+ a Dalhousie student explained that having lecture notes made it easier to follow the mathematics on the board.
+ At DKU,
+ I leave space in my handouts for students to work through examples.
+ I use exit tickets to decide what to revisit in class.
+ In 2026,
+ a student in MATH
 \begin_inset space ~
 \end_inset
 
@@ -1935,11 +2197,13 @@ DKU ratings by teaching year (five-point scale)
 \end_layout
 
 \begin_layout Standard
-From 2020 to 2026, my mean instructor rating at DKU rose from 
+From 2020 to 2026,
+ my mean instructor rating at DKU rose from 
 \series bold
 4.33 to 4.69
 \series default
-. The mean rating for overall course quality rose from 
+.
+ The mean rating for overall course quality rose from 
 \series bold
 4.16 to 4.58
 \series default
@@ -1947,7 +2211,6 @@ From 2020 to 2026, my mean instructor rating at DKU rose from
 \end_layout
 
 \begin_layout Standard
-
 \begin_inset Box Frameless
 position "b"
 hor_pos "c"
@@ -2293,6 +2556,8 @@ endgroup
 \end_layout
 
 \end_inset
+
+
 \end_layout
 
 \end_inset
@@ -2319,6 +2584,7 @@ Survey responses and ratings
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 Year
 \end_layout
@@ -2329,6 +2595,7 @@ Year
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 Sections
 \end_layout
@@ -2339,6 +2606,7 @@ Sections
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 Responses / enrolled
 \end_layout
@@ -2349,6 +2617,7 @@ Responses / enrolled
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 Response rate
 \end_layout
@@ -2359,6 +2628,7 @@ Response rate
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 Instructor mean
 \end_layout
@@ -2369,6 +2639,7 @@ Instructor mean
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 Course quality
 \end_layout
@@ -2717,6 +2988,7 @@ Course quality
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 Pooled
 \end_layout
@@ -2727,6 +2999,7 @@ Pooled
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 20
 \end_layout
@@ -2737,6 +3010,7 @@ Pooled
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 369 / 580
 \end_layout
@@ -2747,6 +3021,7 @@ Pooled
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 63.6%
 \end_layout
@@ -2757,6 +3032,7 @@ Pooled
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 4.47
 \end_layout
@@ -2767,6 +3043,7 @@ Pooled
 \begin_inset Text
 
 \begin_layout Plain Layout
+
 \series bold
 4.33
 \end_layout
@@ -2775,11 +3052,15 @@ Pooled
 </cell>
 </row>
 </lyxtabular>
+
 \end_inset
+
+
 \end_layout
 
 \begin_layout Standard
-Encouragement to participate in class showed the largest gain among the five instructor items, rising from 
+Encouragement to participate in class showed the largest gain among the five instructor items,
+ rising from 
 \series bold
 3.88 in 2020
 \series default
@@ -2794,20 +3075,28 @@ Encouragement to participate in class showed the largest gain among the five ins
 
 \series bold
 Measures.
+
 \series default
- I pooled responses across sections for each item, then gave equal weight to clarity, participation, classroom atmosphere, feedback, and access to help. Students rated course quality separately from 1 (very poor) to 5 (excellent).
+ I pooled responses across sections for each item,
+ then gave equal weight to clarity,
+ participation,
+ classroom atmosphere,
+ feedback,
+ and access to help.
+ Students rated course quality separately from 1 (very poor) to 5 (excellent).
 \end_layout
 
 \begin_layout Standard
 
 \series bold
 Coverage.
+
 \series default
- DKU changed forms in fall 2021. I matched the five items across forms. Course mix and response rates varied. The 2024 results reflect seven responses from one section. Totals exclude two 2023 sections with no responses or reported enrollment.
-\end_layout
-
-\begin_layout Standard
-
+ DKU changed forms in fall 2021.
+ I matched the five items across forms.
+ Course mix and response rates varied.
+ The 2024 results reflect seven responses from one section.
+ Totals exclude two 2023 sections with no responses or reported enrollment.
 \begin_inset Note Note
 status collapsed
 

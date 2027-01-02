@@ -23,6 +23,13 @@ advdate,lastpage,xcolor}
 \titlespacing*{\section}{0pt}{1.5ex plus 1ex minus .2ex}{1.3ex plus .2ex}
 \renewcommand{\headrulewidth}{0pt}
 \setlength{\tabcolsep}{0pt}
+% Keep the talks and publications together within the six-page CV.
+\usepackage{etoolbox}
+\AtBeginEnvironment{xltabular}{\renewcommand{\arraystretch}{0.95}}
+\ifdefined\pdfinfo\pdfinfo{/Title (Curriculum Vitae - Lin Jiu) /Author (Lin Jiu)}\fi
+\setlength{\LTpre}{5pt}
+\setlength{\LTpost}{6pt}
+\titlespacing*{\subsection}{0pt}{1.3ex plus .2ex}{.85ex plus .1ex}
 \end_preamble
 \use_default_options true
 \begin_modules
@@ -1492,7 +1499,7 @@ PI
 \begin_inset Text
 
 \begin_layout Plain Layout
-2023.01–2024.12
+2022.11–2023.11
 \end_layout
 
 \end_inset
@@ -1514,12 +1521,16 @@ PI
 \series bold
 Faculty Learning Community
 \series default
+—
+
+\series bold
+Course Redesign
+\series default
 
 \begin_inset space \hfill{}
 \end_inset
 
-Center for Teaching and Learning,
- DKU
+CTL, DKU
 \end_layout
 
 \end_inset
@@ -6740,7 +6751,7 @@ Journal of Ningde Normal University (Natural Science)
 \end_inset
 
 
-\begin_inset VSpace -14pt
+\begin_inset VSpace -6pt
 \end_inset
 
 
@@ -6758,7 +6769,7 @@ Academic Talks
 \begin_layout Standard
 \noindent
 \begin_inset Tabular
-<lyxtabular version="3" rows="110" columns="3">
+<lyxtabular version="3" rows="112" columns="3">
 <features booktabs="true" islongtable="true" longtabularalignment="left">
 <column alignment="left" valignment="top" width="0pt">
 <column alignment="left" valignment="top" width="0pt">
@@ -7640,6 +7651,76 @@ Number Theory Seminar,
 
 \series bold
 2022
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Feedback from the Tags
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size scriptsize
+\emph on
+Oct.
+ 25
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\size scriptsize
+\emph on
+Turnitin APAC Summit 2022,
+ session on Gradescope analytics,
+ online.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+
 \end_layout
 
 \end_inset
@@ -11462,7 +11543,7 @@ SUMMARY
  Dalhousie University (Dal),
  and Tulane University (TU).
  
-\begin_inset VSpace -15bp
+\begin_inset VSpace -8bp
 \end_inset
 
 
@@ -12254,7 +12335,7 @@ Fall 2015
 \end_inset
 
 
-\begin_inset VSpace -9bp
+\begin_inset VSpace -4bp
 \end_inset
 
 
@@ -12887,7 +12968,7 @@ Judge
 \begin_inset Text
 
 \begin_layout Plain Layout
-2025&2026
+2025 & 2026
 \end_layout
 
 \end_inset

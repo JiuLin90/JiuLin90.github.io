@@ -1492,7 +1492,7 @@ PI
 \begin_inset Text
 
 \begin_layout Plain Layout
-2023.01–2024.12
+2022.11–2023.11
 \end_layout
 
 \end_inset
@@ -12908,20 +12908,18 @@ Judge
 
 \series bold
 SIAM Minisymposium organizer
-\series default
-,
- 
-\shape italic
-Special Functions with Applications in Number Theory and Combinatorics
-\shape default
-.
 \end_layout
 
 \begin_layout Plain Layout
 \begin_inset Formula $\bullet$
 \end_inset
 
-SIAM Annual Meeting,
+ 
+\shape italic
+Special Functions with Applications in Number Theory and Combinatorics
+\shape default
+,
+ SIAM Annual Meeting,
  Cleveland,
  OH,
  July 10,
@@ -12934,6 +12932,11 @@ SIAM Annual Meeting,
 \begin_inset Formula $\bullet$
 \end_inset
 
+ 
+\shape italic
+Special Functions with Applications in Number Theory and Combinatorics
+\shape default
+,
  Third Joint SIAM/CAIMS Annual Meetings,
  Montréal,
  QC,

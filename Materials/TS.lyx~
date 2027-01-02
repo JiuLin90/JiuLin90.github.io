@@ -1,0 +1,3140 @@
+#LyX 2.5 created this file. For more info see https://www.lyx.org/
+\lyxformat 643
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\begin_preamble
+% Page and fonts
+\usepackage[letterpaper,margin=0.93in,top=0.79in,bottom=0.83in,footskip=0.37in]{geometry}
+\IfFileExists{lmodern.sty}{\usepackage{lmodern}}{}
+\usepackage[expansion=false]{microtype}
+\usepackage{xcolor,tikz}
+\usepackage{fancyhdr,titlesec,enumitem,etoolbox}
+\definecolor{inkblue}{HTML}{233E56}
+\definecolor{muted}{HTML}{46545F}
+\definecolor{instructorblue}{HTML}{005F83}
+\definecolor{courseochre}{HTML}{B55617}
+\definecolor{gridline}{HTML}{D4DFE6}
+\AtBeginDocument{\hyphenation{calculus}}
+\ifdefined\pdfglyphtounicode
+  \pdfglyphtounicode{integraltext}{222B}
+  \pdfglyphtounicode{integraldisplay}{222B}
+  \pdfgentounicode=1
+\fi
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.2pt}
+\linespread{1.008}
+
+% Title and footer
+\makeatletter
+\renewcommand{\maketitle}{%
+  \begingroup
+    \centering
+    {\fontsize{18}{22}\selectfont\bfseries\color{inkblue}\@title\par}
+    \vspace{-1pt}\@author\par
+  \endgroup
+  \vspace{3pt}}
+\makeatother
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\small\textcolor{muted}{Lin Jiu\enspace /\enspace Teaching and Mentoring Dossier}}
+\fancyfoot[R]{\small\textcolor{muted}{January 2027\qquad\thepage}}
+
+% Standard sections and subsections, with bookmarks for unnumbered headings
+\newcounter{stmtmark}
+\newcommand{\addstmtmark}[2]{%
+  \stepcounter{stmtmark}\pdfbookmark[#1]{#2}{heading.\arabic{stmtmark}}#2}
+\titleformat{\section}
+  {\fontsize{15}{18}\selectfont\bfseries\color{inkblue}}
+  {Appendix~\thesection.}{.4em}{}
+\titleformat{name=\section,numberless}
+  {\fontsize{13}{15.8}\selectfont\bfseries\color{inkblue}}{}{0pt}{\addstmtmark{1}}
+\titleformat{name=\subsection,numberless}
+  {\fontsize{13}{15.8}\selectfont\bfseries\color{inkblue}}{}{0pt}{\addstmtmark{2}}
+\titlespacing*{\section}{0pt}{3pt}{0.6pt}
+\titlespacing*{\subsection}{0pt}{10pt}{2pt}
+
+% Opening dialogue and examples
+\setlist[description]{style=standard,align=left,font=\bfseries\color{inkblue},
+  leftmargin=.208\linewidth,labelindent=.08\linewidth,labelwidth=.116\linewidth,
+  labelsep=.012\linewidth,itemsep=1.25pt,parsep=0pt,topsep=0pt,partopsep=0pt,
+  before={\fontsize{10.2}{12.55}\selectfont}}
+\newcommand{\bluebold}[1]{{\bfseries\color{inkblue}#1}}
+\setlist[itemize,1]{label=\textcolor{instructorblue}{\normalsize\textbullet},
+  leftmargin=1.18em,labelsep=.54em,topsep=0pt,partopsep=0pt,parsep=0pt,
+  itemsep=4.55pt,before={\fontsize{10.7}{13.6}\selectfont\let\textbf\bluebold}}
+
+% Both pairs of columns are ordinary minipages. The right column uses Quote.
+\makeatletter
+\def\@minipagerestore{%
+  \setlength{\parskip}{5.5pt}\setlength{\emergencystretch}{1em}\hyphenpenalty=3500\relax}
+\makeatother
+\renewenvironment{quote}
+  {\noindent\textcolor[HTML]{A9BBC5}{\vrule width .7pt}\hspace{10pt}%
+   \begin{minipage}[c]{\dimexpr\linewidth-12pt\relax}%
+   \raggedright\fontsize{10.15}{12.35}\selectfont
+   \setlength{\parskip}{5pt}\let\textbf\bluebold}
+  {\end{minipage}}
+
+% Table spacing is local to each table.
+\AtBeginEnvironment{tabularx}{\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.10}}
+\AtBeginEnvironment{tabular*}{\small\setlength{\tabcolsep}{2.5pt}\renewcommand{\arraystretch}{1.18}}
+
+
+% The four characters of the maxim (U+56E0, U+6750, U+65BD, U+6559) are vector outlines from
+% Noto Serif CJK SC. No CJK package, font or external graphic is needed.
+% Keep the original Unicode text available for copying from the PDF.
+\newcommand{\maximtext}{}
+\IfFileExists{accsupp.sty}{%
+  \IfFileExists{lmodern.sty}{%
+    \usepackage{accsupp}
+    \renewcommand{\maximtext}{%
+      \BeginAccSupp{method=hex,unicode,ActualText=56E0675065BD6559,space,spacefont=ec-lmr10,spacechar=23}\EndAccSupp{}}%
+  }{}%
+}{}
+\newcommand{\teachphrase}{%
+  \leavevmode\hbox{\maximtext%
+  \begin{tikzpicture}[x=0.001em,y=0.001em,baseline=0pt]
+    \path[use as bounding box] (0,-90) rectangle (4000,860);
+    \fill (828,750) --(828,21) --(170,21)
+      --(170,750) --cycle (170,-51)
+      --(170,-8) --(828,-8) --(828,-72)
+      --(838,-72) ..controls (862,-72) and (892,-53)..(893,-47) --(893,738)
+      ..controls (914,742) and (930,748)..(937,757) --(856,822) --(818,779)
+      --(176,779) --(105,814) --(105,-77)
+      --(117,-77) ..controls (147,-77) and (170,-61)..(170,-51) --cycle
+      (523,658) ..controls (545,661) and (554,672)..(557,685) --(456,694)
+      ..controls (456,626) and (456,562)..(452,502) --(229,502) --(237,472)
+      --(450,472) ..controls (436,314) and (389,185)..(223,85) --(236,69)
+      ..controls (408,151) and (475,260)..(502,389) ..controls (576,306) and (668,190)..(697,105) ..controls (773,50) and (809,215)..(507,412)
+      ..controls (510,431) and (513,452)..(515,472) --(752,472) ..controls (766,472) and (776,477)..(779,488)
+      ..controls (747,519) and (696,559)..(696,559) --(651,502) --(517,502)
+      ..controls (521,552) and (522,604)..(523,658) --cycle;
+    \fill (1734,838) --(1734,609) --(1488,609)
+      --(1496,579) --(1708,579) ..controls (1644,402) and (1524,221)..(1372,97)
+      --(1385,83) ..controls (1535,181) and (1654,312)..(1734,462) --(1734,23)
+      ..controls (1734,5) and (1728,-1)..(1707,-1) ..controls (1684,-1) and (1565,7)..(1565,7) --(1565,-8)
+      ..controls (1617,-15) and (1644,-22)..(1663,-32) ..controls (1678,-42) and (1684,-57)..(1688,-76) ..controls (1786,-67) and (1799,-33)..(1799,19)
+      --(1799,579) --(1937,579) ..controls (1951,579) and (1960,584)..(1963,595)
+      ..controls (1933,626) and (1884,668)..(1884,668) --(1840,609) --(1799,609)
+      --(1799,800) ..controls (1824,803) and (1833,812)..(1836,827) --cycle
+      (1230,838) --(1230,608) --(1051,608)
+      --(1059,579) --(1216,579) ..controls (1181,421) and (1119,263)..(1029,144)
+      --(1042,131) ..controls (1123,210) and (1185,303)..(1230,407) --(1230,-79)
+      --(1243,-79) ..controls (1267,-79) and (1295,-64)..(1295,-55) --(1295,456)
+      ..controls (1335,414) and (1379,350)..(1391,302) ..controls (1458,251) and (1513,391)..(1295,477) --(1295,579)
+      --(1455,579) ..controls (1469,579) and (1478,584)..(1481,595) ..controls (1450,625) and (1398,666)..(1398,666)
+      --(1354,608) --(1295,608) --(1295,799)
+      ..controls (1319,803) and (1327,812)..(1330,827) --cycle;
+    \fill (2159,836) --(2148,829) ..controls (2185,793) and (2225,730)..(2230,677)
+      ..controls (2292,628) and (2348,763)..(2159,836) --cycle (2764,596)
+      --(2668,607) --(2668,422) --(2566,381)
+      --(2566,486) ..controls (2587,489) and (2597,499)..(2599,512) --(2505,523)
+      --(2505,356) --(2415,320) --(2435,296)
+      --(2505,324) --(2505,13) ..controls (2505,-45) and (2528,-60)..(2617,-60)
+      --(2749,-61) ..controls (2937,-61) and (2973,-51)..(2973,-20) ..controls (2973,-7) and (2966,0)..(2943,7)
+      --(2939,96) --(2927,96) ..controls (2916,55) and (2905,19)..(2897,9)
+      ..controls (2892,3) and (2886,1)..(2873,0) ..controls (2856,-2) and (2810,-3)..(2752,-3) --(2623,-3)
+      ..controls (2573,-3) and (2566,4)..(2566,27) --(2566,349) --(2668,390)
+      --(2668,93) --(2680,93) ..controls (2702,93) and (2727,107)..(2727,115)
+      --(2727,414) --(2844,461) --(2844,220)
+      ..controls (2844,209) and (2842,206)..(2827,206) ..controls (2801,206) and (2757,209)..(2757,209) --(2757,198)
+      ..controls (2782,193) and (2801,185)..(2807,178) ..controls (2813,171) and (2817,158)..(2817,135) ..controls (2891,141) and (2904,175)..(2904,218)
+      --(2904,469) ..controls (2921,473) and (2935,482)..(2941,492) --(2861,534)
+      --(2835,490) --(2727,446) --(2727,570)
+      ..controls (2752,573) and (2761,582)..(2764,596) --cycle (2655,806)
+      --(2553,836) ..controls (2524,700) and (2468,567)..(2408,482) --(2423,472)
+      ..controls (2474,518) and (2521,580)..(2559,652) --(2937,652) ..controls (2951,652) and (2961,657)..(2963,668)
+      ..controls (2930,699) and (2876,741)..(2876,741) --(2828,681) --(2574,681)
+      ..controls (2590,714) and (2604,750)..(2617,786) ..controls (2639,787) and (2651,795)..(2655,806) --cycle
+      (2382,711) --(2337,652) --(2041,652)
+      --(2049,623) --(2159,623) ..controls (2161,376) and (2135,130)..(2031,-71)
+      --(2045,-81) ..controls (2154,65) and (2198,245)..(2216,438) --(2331,438)
+      ..controls (2324,167) and (2308,44)..(2282,17) ..controls (2274,9) and (2266,7)..(2251,7) ..controls (2234,7) and (2193,10)..(2167,13)
+      --(2166,-5) ..controls (2190,-10) and (2213,-17)..(2224,-26) ..controls (2235,-35) and (2237,-52)..(2237,-71)
+      ..controls (2270,-71) and (2303,-61)..(2326,-36) ..controls (2366,6) and (2384,129)..(2392,431) ..controls (2413,434) and (2425,438)..(2432,447)
+      --(2359,507) --(2322,468) --(2219,468)
+      ..controls (2223,519) and (2225,571)..(2227,623) --(2437,623) ..controls (2451,623) and (2462,628)..(2464,639)
+      ..controls (2433,669) and (2382,711)..(2382,711) --cycle;
+    \fill (3039,554) --(3047,524) --(3319,524)
+      ..controls (3292,488) and (3263,453)..(3232,419) --(3082,419) --(3091,389)
+      --(3204,389) ..controls (3150,335) and (3092,285)..(3029,243) --(3040,231)
+      ..controls (3121,275) and (3193,329)..(3258,389) --(3384,389) ..controls (3368,364) and (3347,335)..(3326,312)
+      --(3279,317) --(3279,216) ..controls (3182,202) and (3101,190)..(3055,186)
+      --(3089,107) ..controls (3099,109) and (3108,117)..(3112,129) --(3279,169)
+      --(3279,21) ..controls (3279,7) and (3274,2)..(3256,2) ..controls (3236,2) and (3134,9)..(3134,9)
+      --(3134,-6) ..controls (3178,-12) and (3203,-20)..(3218,-30) ..controls (3231,-41) and (3236,-58)..(3239,-78)
+      ..controls (3331,-69) and (3342,-36)..(3342,17) --(3342,185) ..controls (3421,205) and (3487,223)..(3542,239)
+      --(3539,255) --(3342,225) --(3342,282)
+      ..controls (3365,286) and (3374,293)..(3376,307) --(3357,309) ..controls (3395,332) and (3433,362)..(3459,382)
+      ..controls (3479,384) and (3491,386)..(3499,392) --(3428,457) --(3391,419)
+      --(3289,419) ..controls (3323,453) and (3355,488)..(3383,524) --(3533,524)
+      ..controls (3547,524) and (3556,529)..(3559,540) ..controls (3530,568) and (3484,605)..(3484,605) --(3442,554)
+      --(3407,554) ..controls (3461,625) and (3504,697)..(3537,765) ..controls (3563,761) and (3572,765)..(3578,777)
+      --(3485,818) ..controls (3470,780) and (3453,741)..(3432,702) ..controls (3404,728) and (3363,761)..(3363,761)
+      --(3323,709) --(3303,709) --(3303,799)
+      ..controls (3327,803) and (3338,812)..(3340,827) --(3240,836) --(3240,709)
+      --(3085,709) --(3093,681) --(3240,681)
+      --(3240,554) --cycle (3421,682)
+      ..controls (3397,639) and (3371,596)..(3341,554) --(3303,554) --(3303,681)
+      --(3412,681) --cycle (3641,835)
+      ..controls (3614,640) and (3552,448)..(3479,318) --(3494,308) ..controls (3537,357) and (3574,418)..(3607,485)
+      ..controls (3624,386) and (3648,292)..(3685,209) ..controls (3616,99) and (3514,8)..(3365,-65) --(3374,-79)
+      ..controls (3528,-22) and (3637,54)..(3713,150) ..controls (3762,61) and (3828,-15)..(3918,-74) ..controls (3927,-43) and (3950,-28)..(3979,-23)
+      --(3982,-14) ..controls (3880,37) and (3804,109)..(3747,196) ..controls (3819,305) and (3857,436)..(3877,590)
+      --(3945,590) ..controls (3959,590) and (3968,595)..(3971,606) ..controls (3938,636) and (3885,679)..(3885,679)
+      --(3838,620) --(3663,620) ..controls (3682,674) and (3698,730)..(3711,788)
+      ..controls (3733,789) and (3745,798)..(3748,811) --cycle (3712,257)
+      ..controls (3671,335) and (3643,424)..(3623,519) ..controls (3633,542) and (3643,566)..(3652,590) --(3802,590)
+      ..controls (3789,465) and (3762,354)..(3712,257) --cycle;
+  \end{tikzpicture}}}
+
+% Internal links from the Appendix C guide to the attached PDF pages.
+\newcommand{\reviewlink}[2]{%
+  \hyperlink{#1}{\textcolor{instructorblue}{\textbf{#2}}}}
+\AtBeginEnvironment{tabular*}{%
+  \ifnum\value{section}=3\relax
+    \normalsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.37}%
+  \fi}
+
+% Keep syllabus web and email links active when the source bundle is available.
+\InputIfFileExists{Courses/SyllabusLinks.tex}{}{}
+
+% Show a clear notice if this file has been opened outside its source folder.
+\usepackage{letltxmacro}
+\LetLtxMacro{\attachcoursepdf}{\includepdf}
+\newif\ifnoticeshown
+\renewcommand{\includepdf}[2][]{%
+  \IfFileExists{#2.pdf}{\attachcoursepdf[#1]{#2}}{%
+    \ifnoticeshown\else
+      \global\noticeshowntrue
+      \par\medskip{\small\color{inkblue}\bfseries Incomplete preview.\enspace
+      Open the LyX file from the extracted source ZIP with the
+      \texttt{Courses} and \texttt{Evidence} folders alongside it.\par}%
+      \PackageWarningNoLine{Portfolio}{Course PDFs missing. Incomplete preview}%
+    \fi}}
+
+% Typesetting for the two pages of supporting documents.
+\newcommand{\recordframe}[1]{\begingroup\setlength{\fboxsep}{8pt}\setlength{\fboxrule}{.55pt}\fcolorbox{gridline}{white}{#1}\endgroup}
+% The complete ZIP includes the course files and all four images.
+\newcommand{\checkdossierfiles}{%
+  \ifnoticeshown
+    \renewcommand{\includegraphics}[2][]{\textit{See the source ZIP for the supporting document.}}%
+  \fi}
+\newcommand{\dossierjump}[1]{\hyperlink{dossierAwards}{\textcolor{instructorblue}{\textbf{#1}}}}
+\end_preamble
+\use_default_options true
+\maintain_unincluded_children no
+\begin_local_layout
+Format 104
+InsetLayout Flex:CourseLink
+  LyXType custom
+  LabelString "Course link"
+  LatexType command
+  LatexName reviewlink
+  Decoration classic
+  MultiPar false
+  ResetsFont false
+  Argument 1
+    LabelString "Page"
+    Tooltip "Target in the attached PDF, e.g. calcS.3"
+    Mandatory 1
+    AutoInsert 1
+    PassThru 1
+  EndArgument
+  Font
+    Color blue
+    Series Bold
+  EndFont
+End
+\end_local_layout
+\language american
+\language_package default
+\inputencoding ascii
+\fontencoding T1
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family rmdefault
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format pdf2
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize 11
+\spacing single
+\use_hyperref true
+\pdf_title "Teaching and Mentoring Dossier"
+\pdf_author "Lin Jiu"
+\pdf_bookmarks true
+\pdf_bookmarksnumbered false
+\pdf_bookmarksopen false
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks true
+\pdf_pdfborder false
+\pdf_colorlinks true
+\pdf_backref false
+\pdf_pdfusetitle false
+\pdf_quoted_options "urlcolor=instructorblue, linkcolor=black, citecolor=black"
+\papersize default
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 0
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification default
+\crossref_package prettyref
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\backgroundcolor none
+\fontcolor none
+\notefontcolor lightgray
+\boxbgcolor red
+\table_border_color default
+\table_odd_row_color default
+\table_even_row_color default
+\table_alt_row_colors_start 1
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\docbook_mathml_version 0
+\end_header
+
+\begin_body
+
+\begin_layout Title
+Teaching and Mentoring Statement
+\end_layout
+
+\begin_layout Author
+Lin Jiu
+\begin_inset space \enspace{}
+\end_inset
+
+|
+\begin_inset space \enspace{}
+\end_inset
+
+Duke Kunshan University
+\end_layout
+
+\begin_layout Description
+Zilu 
+\begin_inset Quotes eld
+\end_inset
+
+Should I put what I learn into practice at once?
+\begin_inset Quotes erd
+\end_inset
+
+
+\end_layout
+
+\begin_layout Description
+Confucius 
+\begin_inset Quotes eld
+\end_inset
+
+Consult your father and elder brothers first.
+\begin_inset Quotes erd
+\end_inset
+
+
+\end_layout
+
+\begin_layout Description
+Ran
+\begin_inset space ~
+\end_inset
+
+You 
+\begin_inset Quotes eld
+\end_inset
+
+Should I put what I learn into practice at once?
+\begin_inset Quotes erd
+\end_inset
+
+
+\end_layout
+
+\begin_layout Description
+Confucius 
+\begin_inset Quotes eld
+\end_inset
+
+Yes,
+ act at once.
+\begin_inset Quotes erd
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset space \hfill{}
+\end_inset
+
+
+\size footnotesize
+—
+
+\begin_inset space \thinspace{}
+\end_inset
+
+Adapted from the 
+\emph on
+Analects
+\emph default
+,
+ 11.22
+\begin_inset space \hspace*{}
+\length 8line%
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section*
+Adapting instruction to the learner
+\end_layout
+
+\begin_layout Standard
+Confucius explains to Gongxi Hua that Zilu rushes ahead while Ran
+\begin_inset space ~
+\end_inset
+
+You holds back.
+ The Song scholar 
+\begin_inset CommandInset href
+LatexCommand href
+name "Cheng Yi"
+target "https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=978&la=0&webMd=2"
+literal "false"
+
+\end_inset
+
+'s account of this approach gave rise to the expression 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+teachphrase{}
+\end_layout
+
+\end_inset
+
+,
+ 
+\begin_inset Quotes eld
+\end_inset
+
+tailoring instruction to the individual learner.
+\begin_inset Quotes erd
+\end_inset
+
+ For me,
+ this means being willing to adjust how I teach to suit the student,
+ the topic,
+ and the pace of the course.
+ My aim is to help students develop independent mathematical judgment.
+ When generative AI can supply answers and explanations,
+ what should I teach,
+ and how?
+\end_layout
+
+\begin_layout Standard
+At Tulane,
+ I taught Long Calculus,
+ which spread Calculus
+\begin_inset space ~
+\end_inset
+
+I over two semesters,
+ and Consolidated Calculus (Appendix
+\begin_inset space ~
+\end_inset
+
+A).
+ At Duke Kunshan University (DKU),
+ Introductory Calculus devotes seven weeks each to differentiation and integration.
+ To sustain practice at that pace,
+ I build review into new work.
+ In the first integration lab,
+ students use the chain rule to check an antiderivative.
+\end_layout
+
+\begin_layout Standard
+I use exit tickets to decide when to slow down.
+ In Multivariable Calculus,
+ several of the 38 tickets I read asked why position and velocity were perpendicular.
+ My circle was centered at the origin,
+ so the position vector was a radius.
+ I had made a special case look general.
+ Their questions led to a new exercise.
+ Shift the circle one unit to the right.
+ Where are the vectors still perpendicular?
+\end_layout
+
+\begin_layout Standard
+When a student struggles with a difference quotient,
+ I ask for the last line they can justify.
+ That line helps me decide whether to revisit factoring,
+ discuss the limit,
+ or wait.
+\end_layout
+
+\begin_layout Section*
+Course design in the age of AI
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Frameless
+position "c"
+hor_pos "c"
+has_inner_box 1
+inner_pos "c"
+use_parbox 0
+use_makebox 0
+width "57.8line%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+The Oracle asks Neo to understand his choice.
+ When AI supplies both an answer and an explanation,
+ how can I help students understand the reasoning?
+\end_layout
+
+\begin_layout Plain Layout
+I ask them to justify a step,
+ change one assumption,
+ and see if the same reasoning still works.
+\end_layout
+
+\end_inset
+
+
+\begin_inset space \hfill{}
+\end_inset
+
+
+\begin_inset Box Frameless
+position "c"
+hor_pos "c"
+has_inner_box 1
+inner_pos "c"
+use_parbox 0
+use_makebox 0
+width "38line%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status open
+
+\begin_layout Quote
+
+\series bold
+Neo
+\series default
+
+\begin_inset space \enspace{}
+\end_inset
+
+
+\begin_inset Quotes eld
+\end_inset
+
+But if you already know,
+ how can I make a choice?
+\begin_inset Quotes erd
+\end_inset
+
+
+\end_layout
+
+\begin_layout Quote
+
+\series bold
+The Oracle
+\series default
+
+\begin_inset space \enspace{}
+\end_inset
+
+
+\begin_inset Quotes eld
+\end_inset
+
+… You're here to try to understand why you made it.
+\begin_inset Quotes erd
+\end_inset
+
+
+\end_layout
+
+\begin_layout Quote
+
+\size footnotesize
+—
+
+\begin_inset space \thinspace{}
+\end_inset
+
+
+\emph on
+The Matrix Reloaded
+\emph default
+ (2003)
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Students use AI in their reports.
+ I used it to help adapt two calculus labs for the web.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+Try the 
+\begin_inset CommandInset href
+LatexCommand href
+name "Differentiation Game"
+target "https://jiulin90.github.io/Interactive/differentiation-game.html"
+literal "false"
+
+\end_inset
+
+ and 
+\begin_inset CommandInset href
+LatexCommand href
+name "Choose the Integration Method"
+target "https://jiulin90.github.io/Interactive/integration-method.html"
+literal "false"
+
+\end_inset
+
+ on 
+\begin_inset CommandInset href
+LatexCommand href
+name "Interactive Math"
+target "https://jiulin90.github.io/interactive.html"
+literal "false"
+
+\end_inset
+
+.
+ See my 
+\begin_inset CommandInset href
+LatexCommand href
+name "course list"
+target "https://jiulin90.github.io/teaching.html"
+literal "false"
+
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+AI Study Reports.
+
+\series default
+ Students pose a question,
+ probe one step in the AI's reply,
+ and write their own conclusion.
+ In my sample report for Complex Analysis,
+ the student has already integrated 
+\begin_inset Formula $1/z$
+\end_inset
+
+ around two circles.
+ Why does the interior matter if we integrate only along the curve?
+ The student recognizes that an upper bound alone cannot settle the question and asks why the contributions do not cancel.
+ In an independent check,
+ the student shows that for 
+\begin_inset Formula $1/z^{2}$
+\end_inset
+
+ on the unit circle,
+ they cancel in pairs.
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Differentiation Game.
+
+\series default
+ In Introductory Calculus
+\begin_inset space ~
+\end_inset
+
+I,
+ one student sets a problem,
+ another solves it,
+ and a third checks the answer.
+ Could 
+\begin_inset Formula $2x\sin x$
+\end_inset
+
+ be the derivative of 
+\begin_inset Formula $(x^{2}+3)\sin x$
+\end_inset
+
+?
+ Near zero the function behaves like 
+\begin_inset Formula $3x$
+\end_inset
+
+.
+ Its slope at zero is 
+\begin_inset Formula $3$
+\end_inset
+
+,
+ but the proposed derivative gives 
+\begin_inset Formula $0$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Choose the Integration Method.
+
+\series default
+ In Introductory Calculus
+\begin_inset space ~
+\end_inset
+
+II,
+ I ask students to choose methods for fifteen integrals without evaluating them.
+ Compare 
+\begin_inset Formula $\int xe^{x}\,dx$
+\end_inset
+
+ and 
+\begin_inset Formula $\int xe^{x^{2}}\,dx$
+\end_inset
+
+.
+ Why does changing the exponent from 
+\begin_inset Formula $x$
+\end_inset
+
+ to 
+\begin_inset Formula $x^{2}$
+\end_inset
+
+ lead us from integration by parts to substitution?
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section*
+Student feedback and teaching development
+\end_layout
+
+\begin_layout Standard
+In 2015,
+ a Tulane student wanted more chances to give feedback during class.
+ Four years later,
+ a Dalhousie student explained that having lecture notes made it easier to follow the mathematics on the board.
+ I think of both comments when I prepare a handout.
+ What do students need on the page to follow the argument?
+ Where should I pause and let them work out the next step?
+\end_layout
+
+\begin_layout Standard
+At DKU,
+ I leave space in my handouts for students to work through examples.
+ Their exit tickets tell me which steps to revisit.
+ In 2026,
+ a student in Introductory Calculus
+\begin_inset space ~
+\end_inset
+
+I described using the tickets to plan an independent review.
+ I had designed the tickets to help me decide what to teach next.
+ I now ask whether writing one helps a student decide what to study next.
+\end_layout
+
+\begin_layout Standard
+In the Differentiation Game,
+ a student can challenge a classmate's solution.
+ An exit ticket gives the same student a chance to ask a question privately.
+ Both are ways to participate.
+ In my DKU evaluations,
+ encouragement to participate rose from 3.88 in 2020 to 4.56 in 2026,
+ the largest gain among the five instructor items (Appendix
+\begin_inset space ~
+\end_inset
+
+B).
+\end_layout
+
+\begin_layout Section*
+Undergraduate research and mentoring
+\end_layout
+
+\begin_layout Standard
+In class,
+ I ask students to choose a method.
+ In research,
+ I want them to choose the question.
+\end_layout
+
+\begin_layout Standard
+I began work on my first paper in the spring of 2005,
+ my second semester at Beijing Institute of Technology.
+ That collaboration with Huafei Sun led to 
+\emph on
+On minimal homothetical hypersurfaces
+\emph default
+,
+ published in 2007 (CV
+\begin_inset space ~
+\end_inset
+
+2).
+ Through summer research and capstone projects at DKU,
+ I want students to have the same early opportunity to work on a question whose answer I would like to know myself.
+\begin_inset Foot
+status collapsed
+
+\begin_layout Plain Layout
+At DKU,
+ 
+\begin_inset CommandInset href
+LatexCommand href
+name "Summer Research Scholars (SRS)"
+target "https://academic-services.dukekunshan.edu.cn/student-summer-research-program/summer-ug-research-program/"
+literal "false"
+
+\end_inset
+
+ pairs students with faculty mentors.
+ In 
+\begin_inset CommandInset href
+LatexCommand href
+name "Signature Work (SW)"
+target "https://signature-work.dukekunshan.edu.cn/signature-work-overview/"
+literal "false"
+
+\end_inset
+
+,
+ students pursue a question of their own through a capstone project.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Frameless
+position "c"
+hor_pos "c"
+has_inner_box 1
+inner_pos "c"
+use_parbox 0
+use_makebox 0
+width "57.8line%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status open
+
+\begin_layout Plain Layout
+I mentored DKU Summer Research Scholars in 2022,
+ 2023,
+ and 2026.
+ In 2024,
+ Karl Dilcher and I mentored two Dalhousie undergraduates on cyclotomic polynomials.
+ In our 2026 DKU project,
+ students could begin by computing small Hankel determinants in SageMath or Mathematica.
+\end_layout
+
+\begin_layout Plain Layout
+I sometimes see the next step in a proof.
+ The harder judgment is whether to say so.
+ A hint that helps a student take that step one week may take it away the next.
+\end_layout
+
+\end_inset
+
+
+\begin_inset space \hfill{}
+\end_inset
+
+
+\begin_inset Box Frameless
+position "c"
+hor_pos "c"
+has_inner_box 1
+inner_pos "c"
+use_parbox 0
+use_makebox 0
+width "38line%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status open
+
+\begin_layout Quote
+
+\series bold
+Who asks the next question?
+\end_layout
+
+\begin_layout Quote
+What pattern do you see in the leading coefficients?
+\end_layout
+
+\begin_layout Quote
+Which part of that pattern can you prove?
+\end_layout
+
+\begin_layout Quote
+What question would you pursue next?
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Undergraduate coauthors.
+
+\series default
+ I have published five papers with undergraduates,
+ four with DKU students (CV
+\begin_inset space ~
+\end_inset
+
+7,
+ 29,
+ 35,
+ 38,
+ 39).
+ Our 2026 summer project led to two submitted manuscripts.
+ Yihang Yin and I studied Hankel determinants and Jacobi continued fractions (CV
+\begin_inset space ~
+\end_inset
+
+41).
+ With Kehan Chen and Wangwei Zhao,
+ I investigated two half-degree phenomena in Hankel determinants (CV
+\begin_inset space ~
+\end_inset
+
+42).
+\end_layout
+
+\begin_layout Itemize
+
+\series bold
+Advising and Signature Work.
+
+\series default
+ I have served as primary academic advisor to 29 DKU undergraduates and mentored 10 students across 11 enrollments in Signature Work,
+ our undergraduate capstone.
+ Two projects produced Mathematica packages,
+ one for the method of brackets and one for weakly increasing trees.
+\end_layout
+
+\begin_layout Standard
+Students present work in progress at the Discrete Math Seminar I organize.
+ When a student asks a question I had not thought to ask,
+ I know it is time to follow their lead.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+\start_of_appendix
+Teaching Experience and Recognition
+\end_layout
+
+\begin_layout Standard
+My 
+\series bold
+29 regular course sections
+\series default
+ span three universities.
+ At DKU,
+ I led workshops on MaxHub and WeBWorK.
+ This spring I teach Introductory Calculus
+\begin_inset space ~
+\end_inset
+
+II and Complex Analysis.
+\end_layout
+
+\begin_layout Subsection*
+Regular courses
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="18" columns="3">
+<features booktabs="true" tabularvalignment="middle" tabularwidth="100line%">
+<column alignment="left" valignment="top" special="@{}l">
+<column alignment="left" valignment="top" varwidth="true">
+<column alignment="left" valignment="top" width="2.18in" special=">{\raggedright\arraybackslash}p{2.18in}@{}">
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Course
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Title
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Terms or sections
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row topspace="2pt" interlinespace="2pt">
+<cell multicolumn="1" alignment="left" valignment="top" usebox="none" special="@{}>{\color{inkblue}}l@{}">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Duke Kunshan University
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="2" alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="2" alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+MATH 101A
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Introductory Calculus I:
+ Differentiation
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Fall 2026 (with lab instruction)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+MATH 101B
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Introductory Calculus II:
+ Integration
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Spring 2027 (with lab instruction)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+MATH 105
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Calculus
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2020–2023 (5 sections)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+MATH 201
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Multivariable Calculus
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2020–2026 (4 sections)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+MATH 202
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Linear Algebra
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Fall 2023 and Fall 2026
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+MATH 205
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Probability and Statistics
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Spring 2021 and Spring 2023
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+MATH 301
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Advanced Introduction to Probability
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2021–2023 (4 sections)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+MATH 306
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Number Theory
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Fall 2021 and Fall 2022
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+MATH 307
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Complex Analysis
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Fall 2024 and Spring 2027
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row topspace="2pt" interlinespace="2pt">
+<cell multicolumn="1" alignment="left" valignment="top" usebox="none" special="@{}>{\color{inkblue}}l@{}">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Dalhousie University
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="2" alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="2" alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+MATH 1030
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Matrix Theory and Linear Algebra I
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Summer 2019
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+MATH 3080
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Complex Variables
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Winter 2019
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row topspace="2pt" interlinespace="2pt">
+<cell multicolumn="1" alignment="left" valignment="top" usebox="none" special="@{}>{\color{inkblue}}l@{}">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Tulane University
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="2" alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="2" alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+MATH 1160
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Long Calculus II
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Summer 2014 and Spring 2016
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+MATH 1210
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Calculus I
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Spring 2015
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+MATH 1310
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Consolidated Calculus
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Fall 2015
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection*
+Mini-term,
+ reading,
+ and independent study courses
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="11" columns="3">
+<features booktabs="true" tabularvalignment="middle" tabularwidth="100line%">
+<column alignment="left" valignment="top" special="@{}l">
+<column alignment="left" valignment="top" varwidth="true">
+<column alignment="left" valignment="top" special="l@{}">
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Course
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Title
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Term
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row topspace="2pt" interlinespace="2pt">
+<cell multicolumn="1" alignment="left" valignment="top" usebox="none" special="@{}>{\color{inkblue}}l@{}">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Duke Kunshan University
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="2" alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="2" alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+MINITERM 102
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Experimental Mathematics and Symbolic Computation
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Spring 2023
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+INDSTU 391
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Introduction to Advanced Probability
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Fall 2026
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+INDSTU 391
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Introduction to Algebraic Geometry
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Fall 2022
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+INDSTU 391
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Variational Quantum Algorithms
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Spring 2022
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+INDSTU 391
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Riemann Zeta-Function
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Fall 2021
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+INDSTU 391
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Quantum Algorithm
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Fall 2021
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+INDSTU 391
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Combinatorics
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Fall 2021
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row topspace="2pt" interlinespace="2pt">
+<cell multicolumn="1" alignment="left" valignment="top" usebox="none" special="@{}>{\color{inkblue}}l@{}">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Dalhousie University
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="2" alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="2" alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+MATH 6200
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Integer Partitions and 
+\begin_inset Formula $q$
+\end_inset
+
+-Series
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Winter 2025
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection*
+Selected teaching awards and grants
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="3">
+<features booktabs="true" tabularvalignment="middle" tabularwidth="100line%">
+<column alignment="left" valignment="top" special="@{}l">
+<column alignment="left" valignment="top">
+<column alignment="left" valignment="top" varwidth="true" special=">{\raggedright\arraybackslash}X@{}">
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Year
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+hypertarget{dossierAwards}{}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Institution
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Award or grant
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+hfill
+\backslash
+reviewlink{appendix.D}{Appendix D,
+ pp.~
+\backslash
+pageref*{docsA}--
+\backslash
+pageref*{docsB}}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2026
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+DKU
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Third Prize,
+ 
+\emph on
+Teaching in the Era of AI
+\emph default
+ retreat (RMB
+\begin_inset space ~
+\end_inset
+
+3,000 in research funds)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2022–2023
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+DKU
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Faculty Learning Community Grant for Course Redesign (RMB
+\begin_inset space ~
+\end_inset
+
+10,000)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2022
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+DKU
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Gradescope Research Project Grant (US$2,000)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2013
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Tulane
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="left" valignment="top" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Excellent Graduate Student Teacher
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Student Evaluations and Teaching Development
+\end_layout
+
+\begin_layout Standard
+In 2015,
+ a calculus student at Tulane wished I had asked for feedback more often during class.
+ In 2019,
+ a Dalhousie student explained that having lecture notes made it easier to follow the mathematics on the board.
+ At DKU,
+ I leave space in my handouts for students to work through examples.
+ I use exit tickets to decide what to revisit in class.
+ In 2026,
+ a student in MATH
+\begin_inset space ~
+\end_inset
+
+101A described using those same tickets to decide what to review.
+\end_layout
+
+\begin_layout Subsection*
+DKU ratings by teaching year (five-point scale)
+\end_layout
+
+\begin_layout Standard
+From 2020 to 2026,
+ my mean instructor rating at DKU rose from 
+\series bold
+4.33 to 4.69
+\series default
+.
+ The mean rating for overall course quality rose from 
+\series bold
+4.16 to 4.58
+\series default
+.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Box Frameless
+position "b"
+hor_pos "c"
+has_inner_box 1
+inner_pos "c"
+use_parbox 0
+use_makebox 0
+width "100line%"
+special "none"
+height "1in"
+height_special "totalheight"
+thickness "0.4pt"
+separation "3pt"
+shadowsize "4pt"
+framecolor "black"
+backgroundcolor "none"
+status collapsed
+
+\begin_layout Plain Layout
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+\backslash
+begingroup
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+centering
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+begin{tikzpicture}[x=0.01
+\backslash
+linewidth,y=0.945pt,font=
+\backslash
+small,inner sep=1pt,outer sep=0pt]
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[use as bounding box] (0,-21) rectangle (100,176);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[gridline,line width=0.42pt] (7,0) -- (99,0);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=east,text=muted] at (5.6,0) {3.50};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[gridline,line width=0.42pt] (7,23) -- (99,23);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=east,text=muted] at (5.6,23) {3.75};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[gridline,line width=0.42pt] (7,46) -- (99,46);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=east,text=muted] at (5.6,46) {4.00};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[gridline,line width=0.42pt] (7,69) -- (99,69);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=east,text=muted] at (5.6,69) {4.25};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[gridline,line width=0.42pt] (7,92) -- (99,92);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=east,text=muted] at (5.6,92) {4.50};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[gridline,line width=0.42pt] (7,115) -- (99,115);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=east,text=muted] at (5.6,115) {4.75};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[gridline,line width=0.42pt] (7,138) -- (99,138);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=east,text=muted] at (5.6,138) {5.00};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[text=inkblue] at (10,-12) {2020};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[text=inkblue] at (26.8,-12) {2021};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[text=inkblue] at (43.6,-12) {2022};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[text=inkblue] at (60.4,-12) {2023};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[text=inkblue] at (77.2,-12) {2024};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[text=inkblue] at (94,-12) {2026};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[instructorblue,line width=1.55pt] (19,164) -- (24,164);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+filldraw[fill=instructorblue,draw=white,line width=0.7pt] (21.5,164) circle[radius=3.45pt];
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=west,text=inkblue] at (25,164) {Instructor mean (five items)};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[instructorblue,line width=1.55pt,line join=round] (10,76.698) -- (26.8,65.183) -- (43.6,87.5188) -- (60.4,89.8357) -- (77.2,108.6476) -- (94,109.8221);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+filldraw[fill=instructorblue,draw=white,line width=0.7pt] (10,76.698) circle[radius=3.45pt];
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[text=instructorblue,font=
+\backslash
+small
+\backslash
+bfseries] at (10,87.698) {4.33};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+filldraw[fill=instructorblue,draw=white,line width=0.7pt] (26.8,65.183) circle[radius=3.45pt];
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+filldraw[fill=instructorblue,draw=white,line width=0.7pt] (43.6,87.5188) circle[radius=3.45pt];
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+filldraw[fill=instructorblue,draw=white,line width=0.7pt] (60.4,89.8357) circle[radius=3.45pt];
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+filldraw[fill=instructorblue,draw=white,line width=0.7pt] (77.2,108.6476) circle[radius=3.45pt];
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+filldraw[fill=instructorblue,draw=white,line width=0.7pt] (94,109.8221) circle[radius=3.45pt];
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[text=instructorblue,font=
+\backslash
+small
+\backslash
+bfseries] at (94,120.822) {4.69};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[courseochre,line width=1.55pt] (60,164) -- (65,164);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=white,fill=courseochre,line width=0.7pt] (62.5,164) ++(0pt,4.2pt) -- ++(4.2pt,-4.2pt) -- ++(-4.2pt,-4.2pt) -- ++(-4.2pt,4.2pt) -- cycle;
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[anchor=west,text=inkblue] at (66,164) {Overall course quality};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[courseochre,line width=1.55pt,line join=round] (10,61.0204) -- (26.8,47.9167) -- (43.6,83.2381) -- (60.4,72.4158) -- (77.2,85.4286) -- (94,98.9);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=white,fill=courseochre,line width=0.7pt] (10,61.0204) ++(0pt,4.2pt) -- ++(4.2pt,-4.2pt) -- ++(-4.2pt,-4.2pt) -- ++(-4.2pt,4.2pt) -- cycle;
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[text=courseochre,font=
+\backslash
+small
+\backslash
+bfseries] at (10,50.020) {4.16};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=white,fill=courseochre,line width=0.7pt] (26.8,47.9167) ++(0pt,4.2pt) -- ++(4.2pt,-4.2pt) -- ++(-4.2pt,-4.2pt) -- ++(-4.2pt,4.2pt) -- cycle;
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=white,fill=courseochre,line width=0.7pt] (43.6,83.2381) ++(0pt,4.2pt) -- ++(4.2pt,-4.2pt) -- ++(-4.2pt,-4.2pt) -- ++(-4.2pt,4.2pt) -- cycle;
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=white,fill=courseochre,line width=0.7pt] (60.4,72.4158) ++(0pt,4.2pt) -- ++(4.2pt,-4.2pt) -- ++(-4.2pt,-4.2pt) -- ++(-4.2pt,4.2pt) -- cycle;
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=white,fill=courseochre,line width=0.7pt] (77.2,85.4286) ++(0pt,4.2pt) -- ++(4.2pt,-4.2pt) -- ++(-4.2pt,-4.2pt) -- ++(-4.2pt,4.2pt) -- cycle;
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+path[draw=white,fill=courseochre,line width=0.7pt] (94,98.9) ++(0pt,4.2pt) -- ++(4.2pt,-4.2pt) -- ++(-4.2pt,-4.2pt) -- ++(-4.2pt,4.2pt) -- cycle;
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node[text=courseochre,font=
+\backslash
+small
+\backslash
+bfseries] at (94,87.900) {4.58};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+end{tikzpicture}
+\backslash
+par
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+endgroup
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection*
+Survey responses and ratings
+\end_layout
+
+\begin_layout Standard
+\begin_inset Tabular
+<lyxtabular version="3" rows="8" columns="6">
+<features booktabs="true" tabularvalignment="middle" tabularwidth="100line%">
+<column alignment="left" valignment="top">
+<column alignment="right" valignment="top">
+<column alignment="right" valignment="top">
+<column alignment="right" valignment="top">
+<column alignment="right" valignment="top">
+<column alignment="right" valignment="top" special="r@{}">
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Year
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Sections
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Responses / enrolled
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Response rate
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Instructor mean
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Course quality
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2020
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+49 / 76
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+64.5%
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4.33
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4.16
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2021
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+48 / 81
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+59.3%
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4.21
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4.02
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2022
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+6
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+84 / 138
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+60.9%
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4.45
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4.40
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2023
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+101 / 165
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+61.2%
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4.48
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4.29
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2024
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+7 / 15
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+46.7%
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4.68
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4.43
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2026
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+3
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+80 / 105
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+76.2%
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4.69
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+4.58
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="left" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Pooled
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+20
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+369 / 580
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+63.6%
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+4.47
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="right" valignment="top" topline="true" bottomline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+4.33
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Encouragement to participate in class showed the largest gain among the five instructor items,
+ rising from 
+\series bold
+3.88 in 2020
+\series default
+ to 
+\series bold
+4.56 in 2026
+\series default
+.
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Measures.
+
+\series default
+ I pooled responses across sections for each item,
+ then gave equal weight to clarity,
+ participation,
+ classroom atmosphere,
+ feedback,
+ and access to help.
+ Students rated course quality separately from 1 (very poor) to 5 (excellent).
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Coverage.
+
+\series default
+ DKU changed forms in fall 2021.
+ I matched the five items across forms.
+ Course mix and response rates varied.
+ The 2024 results reflect seven responses from one section.
+ Totals exclude two 2023 sections with no responses or reported enrollment.
+\begin_inset Note Note
+status collapsed
+
+\begin_layout Section
+Sampled Course Syllabi and Evaluations
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document
